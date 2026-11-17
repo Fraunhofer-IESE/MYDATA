@@ -5,19 +5,19 @@
 
   <parent>
     <groupId>de.fraunhofer.iese.mydata</groupId>
-    <artifactId>parent</artifactId>
+    <artifactId>mydata-parent</artifactId>
     <version>5.0.0-SNAPSHOT</version>
     <relativePath>../mydata-parent/pom.xml</relativePath>
   </parent>
 
-  <artifactId>pdp</artifactId>
-  <name>${project.groupId}:${project.artifactId}</name>
-  <description>MYDATA :: PDP</description>
+  <artifactId>mydata-pdp</artifactId>
+  <name>MYDATA :: PDP</name>
+  <description>MYDATA mydata-pdp — Policy Decision Point: policy language, parsing and evaluation of authorization requests.</description>
 
   <dependencies>
     <dependency>
       <groupId>de.fraunhofer.iese.mydata</groupId>
-      <artifactId>core</artifactId>
+      <artifactId>mydata-core</artifactId>
     </dependency>
     <dependency>
       <groupId>org.jspecify</groupId>

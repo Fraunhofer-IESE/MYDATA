@@ -4,20 +4,20 @@
 
   <parent>
     <groupId>de.fraunhofer.iese.mydata</groupId>
-    <artifactId>parent</artifactId>
+    <artifactId>mydata-parent</artifactId>
     <version>5.0.0-SNAPSHOT</version>
     <relativePath>../mydata-parent/pom.xml</relativePath>
   </parent>
 
-  <artifactId>sdk</artifactId>
-  <name>${project.groupId}:${project.artifactId}</name>
-  <description>MYDATA :: SDK with central classes for solution development</description>
+  <artifactId>mydata-sdk</artifactId>
+  <name>MYDATA :: SDK</name>
+  <description>MYDATA mydata-sdk — Java client SDK: PEP, PMP, PIP support, reactive API, environments, plain-java connectors.</description>
   <packaging>jar</packaging>
 
   <dependencies>
     <dependency>
       <groupId>de.fraunhofer.iese.mydata</groupId>
-      <artifactId>core</artifactId>
+      <artifactId>mydata-core</artifactId>
     </dependency>
     <dependency>
       <groupId>org.jspecify</groupId>
@@ -25,7 +25,7 @@
     </dependency>
     <dependency>
       <groupId>de.fraunhofer.iese.mydata</groupId>
-      <artifactId>pdp</artifactId>
+      <artifactId>mydata-pdp</artifactId>
       <optional>true</optional>
     </dependency>
     <dependency>

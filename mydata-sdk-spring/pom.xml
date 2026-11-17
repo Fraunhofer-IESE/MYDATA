@@ -5,19 +5,19 @@
 
   <parent>
     <groupId>de.fraunhofer.iese.mydata</groupId>
-    <artifactId>parent</artifactId>
+    <artifactId>mydata-parent</artifactId>
     <version>5.0.0-SNAPSHOT</version>
     <relativePath>../mydata-parent/pom.xml</relativePath>
   </parent>
 
-  <artifactId>sdk.spring</artifactId>
-  <name>${project.groupId}:${project.artifactId}</name>
-  <description>MYDATA:: Spring extensions for the SDK</description>
+  <artifactId>mydata-sdk-spring</artifactId>
+  <name>MYDATA :: SDK Spring</name>
+  <description>MYDATA mydata-sdk-spring — Spring Boot integration of the SDK (auto-configuration, framework glue).</description>
 
   <dependencies>
     <dependency>
       <groupId>${project.groupId}</groupId>
-      <artifactId>sdk</artifactId>
+      <artifactId>mydata-sdk</artifactId>
     </dependency>
     <dependency>
       <groupId>org.jspecify</groupId>
@@ -25,7 +25,7 @@
     </dependency>
     <dependency>
       <groupId>${project.groupId}</groupId>
-      <artifactId>pdp</artifactId>
+      <artifactId>mydata-pdp</artifactId>
       <optional>true</optional>
     </dependency>
     <dependency>

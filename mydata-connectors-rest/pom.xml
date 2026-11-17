@@ -3,21 +3,21 @@
 
   <parent>
     <groupId>de.fraunhofer.iese.mydata</groupId>
-    <artifactId>parent</artifactId>
+    <artifactId>mydata-parent</artifactId>
     <version>5.0.0-SNAPSHOT</version>
     <relativePath>../mydata-parent/pom.xml</relativePath>
   </parent>
 
-  <artifactId>connectors.rest</artifactId>
+  <artifactId>mydata-connectors-rest</artifactId>
   <packaging>jar</packaging>
 
-  <name>${project.groupId}:${project.artifactId}</name>
-  <description>MYDATA :: REST Connectors</description>
+  <name>MYDATA :: Connectors REST</name>
+  <description>MYDATA mydata-connectors-rest — REST client connectors (PIP, PDP, PMP, PXP, ManagementService).</description>
 
   <dependencies>
     <dependency>
       <groupId>de.fraunhofer.iese.mydata</groupId>
-      <artifactId>core</artifactId>
+      <artifactId>mydata-core</artifactId>
     </dependency>
     <dependency>
       <groupId>org.jspecify</groupId>
