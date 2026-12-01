@@ -26,7 +26,7 @@ import static org.junit.Assert.assertNotNull;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-import de.fraunhofer.iese.mydata.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
 import de.fraunhofer.iese.mydata.exception.InitializationException;
 import de.fraunhofer.iese.mydata.sdk.spring.pep.pepinterfaces.SingletonAction;
 

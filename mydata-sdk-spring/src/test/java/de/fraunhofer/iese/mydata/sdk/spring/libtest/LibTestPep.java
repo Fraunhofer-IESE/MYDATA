@@ -23,9 +23,9 @@
 package de.fraunhofer.iese.mydata.sdk.spring.libtest;
 
 import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.reactive.common.EventParameter;
-import de.fraunhofer.iese.mydata.reactive.common.EventSpecification;
-import de.fraunhofer.iese.mydata.reactive.common.PepServiceDescription;
+import de.fraunhofer.iese.mydata.sdk.reactive.common.EventParameter;
+import de.fraunhofer.iese.mydata.sdk.reactive.common.EventSpecification;
+import de.fraunhofer.iese.mydata.sdk.reactive.common.PepServiceDescription;
 
 import io.reactivex.rxjava3.core.Observable;
 

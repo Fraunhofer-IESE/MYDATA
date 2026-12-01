@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.pxp;
 
-import de.fraunhofer.iese.mydata.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
 import de.fraunhofer.iese.mydata.sdk.spring.autoconfiguration.MyDataConfigurationProperties;
 import de.fraunhofer.iese.mydata.component.ComponentType;
 import de.fraunhofer.iese.mydata.sdk.spring.registry.ComponentServicePostProcessor;

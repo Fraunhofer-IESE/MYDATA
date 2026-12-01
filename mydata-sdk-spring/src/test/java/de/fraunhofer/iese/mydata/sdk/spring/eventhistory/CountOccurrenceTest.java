@@ -26,7 +26,7 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertTrue;
 
-import de.fraunhofer.iese.mydata.MyDataEnvironmentManager;
+import de.fraunhofer.iese.mydata.sdk.environment.MyDataEnvironmentManager;
 import de.fraunhofer.iese.mydata.component.ComponentId;
 import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
 import de.fraunhofer.iese.mydata.exception.ResourceUpdateException;

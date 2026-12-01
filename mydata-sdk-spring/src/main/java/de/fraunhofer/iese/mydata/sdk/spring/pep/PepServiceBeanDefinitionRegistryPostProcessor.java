@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.pep;
 
-import de.fraunhofer.iese.mydata.reactive.common.PepServiceDescription;
+import de.fraunhofer.iese.mydata.sdk.reactive.common.PepServiceDescription;
 
 import org.springframework.beans.BeansException;
 import org.springframework.beans.FatalBeanException;

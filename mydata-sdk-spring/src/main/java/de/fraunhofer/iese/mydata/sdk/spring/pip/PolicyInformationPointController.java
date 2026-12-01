@@ -25,7 +25,7 @@ package de.fraunhofer.iese.mydata.sdk.spring.pip;
 import static org.springframework.http.HttpStatus.OK;
 import static org.springframework.http.MediaType.APPLICATION_JSON_VALUE;
 
-import de.fraunhofer.iese.mydata.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
 import de.fraunhofer.iese.mydata.common.MyDataEntity;
 import de.fraunhofer.iese.mydata.component.ComponentId;
 import de.fraunhofer.iese.mydata.component.health.HealthStatus;

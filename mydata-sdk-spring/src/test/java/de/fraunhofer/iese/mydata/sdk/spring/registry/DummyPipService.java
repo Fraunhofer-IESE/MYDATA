@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.registry;
 
-import de.fraunhofer.iese.mydata.registry.ActionDescription;
+import de.fraunhofer.iese.mydata.sdk.registry.ActionDescription;
 
 @TestService(componentName = "1234", path = "somePath")
 public class DummyPipService {

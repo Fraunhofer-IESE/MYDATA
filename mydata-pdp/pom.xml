@@ -11,6 +11,7 @@
   </parent>
 
   <artifactId>mydata-pdp</artifactId>
+  <packaging>jar</packaging>
   <name>MYDATA :: PDP</name>
   <description>MYDATA mydata-pdp — Policy Decision Point: policy language, parsing and evaluation of authorization requests.</description>
 

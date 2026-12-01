@@ -29,7 +29,7 @@ import de.fraunhofer.iese.mydata.component.health.HealthStatus;
 import de.fraunhofer.iese.mydata.component.health.Status;
 import de.fraunhofer.iese.mydata.component.interfaces.IPolicyInformationPoint;
 import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.internal.IMyDataEnvironmentFullFace;
+import de.fraunhofer.iese.mydata.sdk.internal.IMyDataEnvironmentFullFace;
 import de.fraunhofer.iese.mydata.policy.PipRequest;
 import de.fraunhofer.iese.mydata.policy.event.InfoId;
 import de.fraunhofer.iese.mydata.policy.exception.InformationUndeterminableException;

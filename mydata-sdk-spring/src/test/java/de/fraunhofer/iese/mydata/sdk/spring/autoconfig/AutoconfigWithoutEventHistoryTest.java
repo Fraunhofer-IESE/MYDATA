@@ -22,8 +22,8 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.autoconfig;
 
-import de.fraunhofer.iese.mydata.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.MyDataEnvironmentManager;
+import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.environment.MyDataEnvironmentManager;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;

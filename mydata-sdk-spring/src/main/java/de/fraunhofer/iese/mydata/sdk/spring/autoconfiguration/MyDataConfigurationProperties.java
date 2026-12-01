@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.autoconfiguration;
 
-import de.fraunhofer.iese.mydata.OperationalMode;
+import de.fraunhofer.iese.mydata.sdk.environment.OperationalMode;
 import de.fraunhofer.iese.mydata.solution.SolutionId;
 
 import jakarta.validation.Valid;

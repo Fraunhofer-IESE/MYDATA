@@ -28,8 +28,8 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-import de.fraunhofer.iese.mydata.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.OperationalMode;
+import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.environment.OperationalMode;
 import de.fraunhofer.iese.mydata.component.ComponentId;
 import de.fraunhofer.iese.mydata.component.ComponentType;
 import de.fraunhofer.iese.mydata.exception.ConflictingResourceException;

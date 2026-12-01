@@ -23,8 +23,8 @@
 package de.fraunhofer.iese.mydata.sdk.spring.libtest;
 
 import de.fraunhofer.iese.mydata.sdk.spring.pxp.PxpService;
-import de.fraunhofer.iese.mydata.registry.ActionDescription;
-import de.fraunhofer.iese.mydata.registry.ActionParameterDescription;
+import de.fraunhofer.iese.mydata.sdk.registry.ActionDescription;
+import de.fraunhofer.iese.mydata.sdk.registry.ActionParameterDescription;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

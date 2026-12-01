@@ -23,8 +23,8 @@
 package de.fraunhofer.iese.mydata.sdk.spring.libtest;
 
 import de.fraunhofer.iese.mydata.sdk.spring.pip.PipService;
-import de.fraunhofer.iese.mydata.registry.ActionDescription;
-import de.fraunhofer.iese.mydata.registry.ActionParameterDescription;
+import de.fraunhofer.iese.mydata.sdk.registry.ActionDescription;
+import de.fraunhofer.iese.mydata.sdk.registry.ActionParameterDescription;
 
 @PipService(componentName = "lib-test-pip")
 public class LibTestPip {

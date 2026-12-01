@@ -22,8 +22,8 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.libtest;
 
-import de.fraunhofer.iese.mydata.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.MyDataEnvironmentManager;
+import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.environment.MyDataEnvironmentManager;
 import de.fraunhofer.iese.mydata.sdk.spring.eventhistory.EnableEventHistory;
 import de.fraunhofer.iese.mydata.exception.ConflictingResourceException;
 import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
@@ -34,7 +34,7 @@ import de.fraunhofer.iese.mydata.policy.PolicyId;
 import de.fraunhofer.iese.mydata.policy.event.Event;
 import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
 import de.fraunhofer.iese.mydata.policy.exception.InhibitException;
-import de.fraunhofer.iese.mydata.util.MyDataUtil;
+import de.fraunhofer.iese.mydata.sdk.util.MyDataUtil;
 
 import org.junit.AfterClass;
 import org.junit.Assert;
