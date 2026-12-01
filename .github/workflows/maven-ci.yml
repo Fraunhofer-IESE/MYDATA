@@ -99,7 +99,7 @@ jobs:
           reports: target/site/jacoco-aggregate/jacoco.xml
           targetdir: coveragereport
           reporttypes: Cobertura;MarkdownSummaryGithub
-          sourcedirs: core/src/main/java;connectors-rest/src/main/java;pdp/src/main/java;sdk/src/main/java;sdk-spring/src/main/java
+          sourcedirs: mydata-core/src/main/java;mydata-connectors-rest/src/main/java;mydata-pdp/src/main/java;mydata-sdk/src/main/java;mydata-sdk-spring/src/main/java
 
       - name: Upload Cobertura report
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
