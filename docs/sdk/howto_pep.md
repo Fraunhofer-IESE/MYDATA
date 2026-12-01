@@ -46,7 +46,7 @@ By default, several generic modifiers are available, e.g.:
 - **Anagram**: Rearranges the letters of an event parameter or parts of a complex parameter using JsonPath
 - **Append**: Appends prefix or suffix to an event parameter or parts of a complex parameter using JsonPath
 
-Custom modifiers can be developed by implementing the [ModifierMethod](../api-sdk/de/fraunhofer/iese/mydata/pep/common/ModifierMethod.html) interface.
+Custom modifiers can be developed by implementing the [ModifierMethod](../api-sdk/de/fraunhofer/iese/mydata/sdk/pep/common/ModifierMethod.html) interface.
 The following example shows the AnagramModifier:
 
 ```java
@@ -133,7 +133,7 @@ Annotation `@Modifiers` specifies the association with the event, which will be 
 There are several ways to specify the `@Modifiers` annotation:
 
 - `@Modifiers(classNames = {AppendModifierMethod.class})`: It is used to specify the exact modifier classes.
-- `@Modifiers(packageNames = {"de.fraunhofer.iese.mydata.pep.modifiers"})`: It is used to specify a list of packages.
+- `@Modifiers(packageNames = {"de.fraunhofer.iese.mydata.sdk.pep.modifiers"})`: It is used to specify a list of packages.
 All existing modifiers in these packages will be added.
 - `@Modifiers`: It is used to add all available modifiers of all packages.
 
@@ -156,11 +156,14 @@ The methods specified above will generate an implementation for the specified `D
 
 Once the interfaces have been generated, the PEP needs to provide methods for policy enforcement.
 Using RxPEP, the return type of an enforcement method is `Observable<Event>` and by subscribing to that `Observable<Event>` one can access the decision.
+The reactive type comes from `io.reactivex.rxjava3.core.Observable`.
 
 The DocumentationAPI for `RxPEP` looks as follows:
 
 ```java
-@Modifiers(packageNames = {"de.fraunhofer.iese.mydata.pep.modifiers.basic"}, classNames = { AddModifierMethod.class })
+import io.reactivex.rxjava3.core.Observable;
+
+@Modifiers(packageNames = {"de.fraunhofer.iese.mydata.sdk.pep.modifiers.basic", "de.fraunhofer.iese.mydata.sdk.pep.modifiers.string", "de.fraunhofer.iese.mydata.sdk.pep.modifiers.arithmetic"}, classNames = { AddModifierMethod.class })
 public interface RxPEPDocumentationAPI {
 
   // arguments user and address will be used as parameter in event

@@ -75,11 +75,11 @@ It is a central part of the MYDATA Control Technologies Library and enables deve
 To do so, it provides access to the PMP and some really practical methods to ease the use.
 
 You can find the corresponding API-Documentation here:
-[IMyDataEnvironment](../api-sdk/de/fraunhofer/iese/mydata/IMyDataEnvironment.html)
+[IMyDataEnvironment](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html)
 
 The following sections describe how to use it.
 
-## About sdk and sdk.spring Maven Artifacts
+## About mydata-sdk and mydata-sdk-spring Maven Artifacts
 
 MYDATA Control Technologies Library can be used with or without Spring.
 If you use Spring, you will benefit from numerous features and simplified functions.
@@ -97,35 +97,35 @@ If you choose to use it without Spring, please adapt the following configuration
 
 Version Property to add in the `properties` Section of your `pom.xml`:
 ```xml
-<mydata.version>4.0.0</mydata.version>
+<mydata.version>5.0.0-SNAPSHOT</mydata.version>
 ```
 
 Dependency to add in the `dependencies` Section
 ```xml
 <dependency>
     <groupId>de.fraunhofer.iese.mydata</groupId>
-    <artifactId>sdk</artifactId>
+    <artifactId>mydata-sdk</artifactId>
     <version>${mydata.version}</version>
 </dependency>
 ```
 
-Additionally, the `pdp` dependency has to be added if your application uses one of our local modes:
+Additionally, the `mydata-pdp` dependency has to be added if your application uses one of our local modes:
 
 ```xml
 <dependency>
     <groupId>de.fraunhofer.iese.mydata</groupId>
-    <artifactId>pdp</artifactId>
+    <artifactId>mydata-pdp</artifactId>
     <version>${mydata.version}</version>
 </dependency>
 ```
 This artifact contains the components necessary for local policy evaluation and decision-making.
 
-The `connectors.rest` dependency has to be added if your application uses the cloud-sync mode, cloud mode, or if it needs remote components accessible via HTTP:
+The `mydata-connectors-rest` dependency has to be added if your application uses the cloud-sync mode, cloud mode, or if it needs remote components accessible via HTTP:
 
 ```xml
 <dependency>
     <groupId>de.fraunhofer.iese.mydata</groupId>
-    <artifactId>connectors.rest</artifactId>
+    <artifactId>mydata-connectors-rest</artifactId>
     <version>${mydata.version}</version>
 </dependency>
 ```
@@ -134,15 +134,19 @@ This artifact contains the connectors required to communicate with MYDATA Contro
 
 ### Configuration with Spring
 
-To use the MYDATA Control Technologies Library in combination with Spring, simply add this dependency (additional to the items from the previous section) to your `pom.xml`:
+To use the MYDATA Control Technologies Library with Spring Boot, define the `mydata.version` property as above and add this dependency to your `pom.xml`:
 
 ```xml
 <dependency>
     <groupId>de.fraunhofer.iese.mydata</groupId>
-    <artifactId>sdk.spring</artifactId>
+    <artifactId>mydata-sdk-spring</artifactId>
     <version>${mydata.version}</version>
 </dependency>
 ```
+
+The starter includes `mydata-sdk`, `mydata-pdp`, and `spring-boot-starter-data-jpa` transitively.
+Spring Boot may therefore auto-configure a data source even without Event History; provide a suitable JDBC driver and data source configuration, or disable data source auto-configuration if it is not needed.
+For cloud-sync mode, cloud mode, or remote components accessible via HTTP, add `mydata-connectors-rest` as described above.
 
 > **ℹ️ NOTE**
 > If you are using the library in cloud mode and want to benefit from automatic exposure of PIP/PXP components, you also have to add a dependency for `spring-boot-starter-web`.
@@ -175,11 +179,11 @@ That’s it, you successfully initialized the MYDATA Control Technologies Librar
 
 > **ℹ️ NOTE**
 > Please note that we supply `null` as a parameter to the initialize method as the Event History is currently only available in combination with Spring.
-> For further information on how to enable this feature with our `sdk.spring`, please have a look at: [Event History](#event-history).
+> For further information on how to enable this feature with our `mydata-sdk-spring`, please have a look at: [Event History](#event-history).
 
 In order to initialize the MYDATA Control Technologies Library with another operational mode, just choose the appropriate initialize method and provide the required parameters.
 A more detailed documentation about the available initializer methods and the required arguments can be found in the corresponding
-[Javadoc](../api-sdk/de/fraunhofer/iese/mydata/internal/IMyDataEnvironmentInitializer.html).
+[Javadoc](../api-sdk/de/fraunhofer/iese/mydata/sdk/internal/IMyDataEnvironmentInitializer.html).
 
 Some more examples:
 
@@ -299,13 +303,13 @@ public class MailPxp {
 You will have to pay special attention when registering PIP/PXP components because they need to be accessible to the PDP. Currently we distinguish three modes in which a service component can be registered to the `IMyDataEnvironment`:
 
 - **local:** component instance will be registered to the MyDataEnvironment, will be accessible to local PDP and component information will be published to PMP; no need to provide further information like URL.
--> [`registerLocalPip(...,...)`](../api-sdk/de/fraunhofer/iese/mydata/IMyDataEnvironment.html#registerLocalPip(java.lang.String,java.lang.Object)) and [`registerLocalPxp(...,...)`](../api-sdk/de/fraunhofer/iese/mydata/IMyDataEnvironment.html#registerLocalPxp(java.lang.String,java.lang.Object))
+-> [`registerLocalPip(...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerLocalPip(java.lang.String,java.lang.Object)) and [`registerLocalPxp(...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerLocalPxp(java.lang.String,java.lang.Object))
 - **managed:** component instance will be registered to the MyDataEnvironment, can programmatically be retrieved via
-[`getManagedPip(...)`](../api-sdk/de/fraunhofer/iese/mydata/IMyDataEnvironment.html#getManagedPip(de.fraunhofer.iese.mydata.component.ComponentId)) / [`getManagedPxp(...)`](../api-sdk/de/fraunhofer/iese/mydata/IMyDataEnvironment.html#getManagedPxp(de.fraunhofer.iese.mydata.component.ComponentId)) and the corresponding component information is published to the PMP.
--> [`registerManagedPip(...,...,...)`](../api-sdk/de/fraunhofer/iese/mydata/IMyDataEnvironment.html#registerManagedPip(java.lang.String,java.lang.Object,java.util.List)) and [`registerManagedPxp(...,...,...)`](../api-sdk/de/fraunhofer/iese/mydata/IMyDataEnvironment.html#registerManagedPxp(java.lang.String,java.lang.Object,java.util.List))
+[`getManagedPip(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#getManagedPip(de.fraunhofer.iese.mydata.component.ComponentId)) / [`getManagedPxp(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#getManagedPxp(de.fraunhofer.iese.mydata.component.ComponentId)) and the corresponding component information is published to the PMP.
+-> [`registerManagedPip(...,...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerManagedPip(java.lang.String,java.lang.Object,java.util.List)) and [`registerManagedPxp(...,...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerManagedPxp(java.lang.String,java.lang.Object,java.util.List))
 **You are in charge to make the component accessible for the PDP under the specified URL.**
 - **unmanaged:** component will not be managed by the MyDataEnvironment, only the component information is published to the PMP.
--> [`registerUnmanagedPip(...)`](../api-sdk/de/fraunhofer/iese/mydata/IMyDataEnvironment.html#registerUnmanagedPip(de.fraunhofer.iese.mydata.component.information.PipComponentInformation)) and [`registerUnmanagedPxp(...)`](../api-sdk/de/fraunhofer/iese/mydata/IMyDataEnvironment.html#registerUnmanagedPxp(de.fraunhofer.iese.mydata.component.information.PxpComponentInformation))
+-> [`registerUnmanagedPip(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerUnmanagedPip(de.fraunhofer.iese.mydata.component.information.PipComponentInformation)) and [`registerUnmanagedPxp(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerUnmanagedPxp(de.fraunhofer.iese.mydata.component.information.PxpComponentInformation))
 **You are in charge to make the component accessible for the PDP.**
 
 > **⚠️ WARNING**
@@ -391,6 +395,8 @@ You just need to declare its interface with the according annotations:
 
 **Declare a custom reactive PEP**
 ```java
+import io.reactivex.rxjava3.core.Observable;
+
 @Modifiers // add all available modifiers
 public interface MyPep {
   @EventSpecification(action = "my-action")
@@ -444,7 +450,7 @@ System.out.println(enforcedUser.getName());
 > **⚠️ WARNING**
 > The checked Exceptions a "normal PEP" declares to throw will become unchecked RuntimeExceptions when leaving the "reactive world" by blocking for a result.
 > Your IDE will not support you in catching all relevant Exceptions.
-> To overcome this drawback we provide a helper function ([`MyDataUtil::checkedBlockingGet`](../api-sdk/de/fraunhofer/iese/mydata/util/MyDataUtil.html#checkedBlockingGet(rx.Observable))) that enables you to block safely for a result.
+> To overcome this drawback we provide a helper function ([`MyDataUtil::checkedBlockingGet`](../api-sdk/de/fraunhofer/iese/mydata/sdk/util/MyDataUtil.html#checkedBlockingGet(io.reactivex.rxjava3.core.Observable))) that enables you to block safely for a result.
 > To do so, it has several _throws declarations_ to assist you in appropriately declaring the catch clauses.
 
 **Using the custom reactive PEP (safe)**
@@ -476,7 +482,7 @@ Just keep an eye on appropriate error handling.
 
 ### Using the Library with Spring
 
-In order to use MYDATA Control Technologies Library with Spring, you need to include the appropriate [maven dependency](#about-sdk-and-sdkspring-maven-artifacts).
+In order to use MYDATA Control Technologies Library with Spring, you need to include the appropriate [Maven dependency](#configuration-with-spring).
 
 #### Configuration of the Library (application.yml)
 
@@ -724,8 +730,12 @@ public class MyApplication {
 
 > **ℹ️ NOTE**
 > Event History feature uses a database.
-> Make sure to add a dependency to `org.springframework.boot:spring-boot-starter-data-jpa` and [configure the database connection](#configuration-of-the-library-applicationyml).
-> Further, the use of Event History feature is only meaningful in combination with using one of our local modes and therefore requires the `pdp` dependency (see [Dependencies](#about-sdk-and-sdkspring-maven-artifacts)).
+> The starter includes `org.springframework.boot:spring-boot-starter-data-jpa`; add a database driver and [configure the database connection](#configuration-of-the-library-applicationyml).
+> Event History is only meaningful in combination with one of our local modes; `mydata-sdk-spring` includes the required `mydata-pdp` dependency.
+>
+> **⚠️ WARNING**
+> When using the Event History feature, make sure to properly configure your database settings.
+> Failing to do so might lead to application startup failures or runtime exceptions.
 
 ##### Autoregistration and Instantiation of PEPs
 
@@ -747,6 +757,8 @@ Inside those packages, the mechanism will look for Interfaces annotated with `@P
 
 **Annotate your PEPs so they can be found**
 ```java
+import io.reactivex.rxjava3.core.Observable;
+
 @PepServiceDescription(componentName = "my-pep")
 @Modifiers // add all available modifiers
 public interface MyPep {

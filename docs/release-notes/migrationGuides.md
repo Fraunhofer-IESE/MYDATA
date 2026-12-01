@@ -1,4 +1,4 @@
-﻿# ![](../assets/images/code-commit.svg) Migration Guides
+# ![](../assets/images/code-commit.svg) Migration Guides
 
 ## Migration from MYDATA Control Technologies 3.x to 4.0
 
@@ -22,12 +22,12 @@ Example packages: org.springframework.boot.spring-boot-test
 ```xml
 <dependency>
 	<groupId>de.fraunhofer.iese.mydata</groupId>
-	<artifactId>core</artifactId>
+	<artifactId>mydata-core</artifactId>
 	<version>${mydata.version}</version>
 </dependency>
 <dependency>
 	<groupId>de.fraunhofer.iese.mydata</groupId>
-	<artifactId>sdk</artifactId>
+	<artifactId>mydata-sdk</artifactId>
 	<version>${mydata.version}</version>
 </dependency>
 ```
@@ -42,10 +42,10 @@ Example packages: org.springframework.boot.spring-boot-test
 import de.fraunhofer.iese.mydata.policy.event.Event;
 import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
 import de.fraunhofer.iese.mydata.policy.exception.InhibitException;
-import de.fraunhofer.iese.mydata.util.MyDataUtil;
+import de.fraunhofer.iese.mydata.sdk.util.MyDataUtil;
 ```
 
-- When replacing the old imports, consider replacing the PEP calls too. With MYDATA Control Technologies 4.0 there are a few helper (like [MyDataUtil](../api-sdk/de/fraunhofer/iese/mydata/util/MyDataUtil) that enable an easier handling of PEPs (see also [Using a custom PEP](../sdk/howto_library.html#_enforce_data_using_a_custom_reactive_pep)):
+- When replacing the old imports, consider replacing the PEP calls too. With MYDATA Control Technologies 4.0 there are a few helper (like [MyDataUtil](../api-sdk/de/fraunhofer/iese/mydata/sdk/util/MyDataUtil.html) that enable an easier handling of PEPs (see also [Using a custom PEP](../sdk/howto_library.html#_enforce_data_using_a_custom_reactive_pep)):
 
 ```java
 MyPep myPep = ...;
@@ -68,13 +68,14 @@ try {
 System.out.println(enforcedUser.getName());
 ```
 
-- In your PEP definition, remove old annotations like `@PEPServiceDescription` or `@ProvidedModifiers`. Replace them with `@Modifiers` in case you want to scan all your packages for available modifiers. `@Modifiers(packageNames = {"de.fraunhofer.iese.mydata.pep.modifiers"})` will limit the search scope and provides a better performance. Relevant imports in PEPs are:
+- In your PEP definition, remove old annotations like `@PEPServiceDescription` or `@ProvidedModifiers`. Replace them with `@Modifiers` in case you want to scan all your packages for available modifiers. `@Modifiers(packageNames = {"de.fraunhofer.iese.mydata.sdk.pep.modifiers"})` will limit the search scope and provides a better performance. Relevant imports in PEPs are:
 
 ```java
 import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.reactive.common.EventParameter;
-import de.fraunhofer.iese.mydata.reactive.common.EventSpecification;
-import de.fraunhofer.iese.mydata.reactive.common.Modifiers;
+import de.fraunhofer.iese.mydata.sdk.reactive.common.EventParameter;
+import de.fraunhofer.iese.mydata.sdk.reactive.common.EventSpecification;
+import de.fraunhofer.iese.mydata.sdk.reactive.common.Modifiers;
+import io.reactivex.rxjava3.core.Observable;
 ```
 
 - Also in your PEP definition, remove the no longer valid `scope` parameter from the `@EventSpecification`
