@@ -2,9 +2,6 @@
 
 These release notes summarize the development of **IND²UCE / MYDATA Control Technologies** at the **major version level**.
 
-For migration guides, click [here](migrationGuides).
-
-
 ## 5.0
 **Guiding idea:** MYDATA becomes open source.
 

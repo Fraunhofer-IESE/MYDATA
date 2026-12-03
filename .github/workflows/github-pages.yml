@@ -52,9 +52,9 @@ jobs:
           missing=0
 
           for file in \
-            core/target/reports/apidocs/index.html \
-            sdk/target/reports/apidocs/index.html \
-            sdk-spring/target/reports/apidocs/index.html
+            mydata-core/target/reports/apidocs/index.html \
+            mydata-sdk/target/reports/apidocs/index.html \
+            mydata-sdk-spring/target/reports/apidocs/index.html
           do
             if [[ -f "$file" ]]; then
               printf 'Found: %s\n' "$file"
@@ -92,13 +92,13 @@ jobs:
             _site/api-sdk \
             _site/api-sdk-spring
 
-          cp -a core/target/reports/apidocs/. \
+          cp -a mydata-core/target/reports/apidocs/. \
             _site/api-core/
 
-          cp -a sdk/target/reports/apidocs/. \
+          cp -a mydata-sdk/target/reports/apidocs/. \
             _site/api-sdk/
 
-          cp -a sdk-spring/target/reports/apidocs/. \
+          cp -a mydata-sdk-spring/target/reports/apidocs/. \
             _site/api-sdk-spring/
 
       - name: Verify generated site

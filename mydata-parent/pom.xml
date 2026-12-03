@@ -4,12 +4,12 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>de.fraunhofer.iese.mydata</groupId>
-  <artifactId>parent</artifactId>
+  <artifactId>mydata-parent</artifactId>
   <packaging>pom</packaging>
   <version>5.0.0-SNAPSHOT</version>
 
-  <name>${project.groupId}:${project.artifactId}</name>
-  <description>MYDATA :: Parent</description>
+  <name>MYDATA Parent</name>
+  <description>MYDATA Parent</description>
   <url>https://github.com/Fraunhofer-IESE/MYDATA</url>
 
   <licenses>
@@ -120,27 +120,27 @@
       </dependency>
       <dependency>
         <groupId>de.fraunhofer.iese.mydata</groupId>
-        <artifactId>core</artifactId>
+        <artifactId>mydata-core</artifactId>
         <version>${project.version}</version>
       </dependency>
       <dependency>
         <groupId>de.fraunhofer.iese.mydata</groupId>
-        <artifactId>connectors.rest</artifactId>
+        <artifactId>mydata-connectors-rest</artifactId>
         <version>${project.version}</version>
       </dependency>
       <dependency>
         <groupId>de.fraunhofer.iese.mydata</groupId>
-        <artifactId>pdp</artifactId>
+        <artifactId>mydata-pdp</artifactId>
         <version>${project.version}</version>
       </dependency>
       <dependency>
         <groupId>de.fraunhofer.iese.mydata</groupId>
-        <artifactId>sdk</artifactId>
+        <artifactId>mydata-sdk</artifactId>
         <version>${project.version}</version>
       </dependency>
       <dependency>
         <groupId>de.fraunhofer.iese.mydata</groupId>
-        <artifactId>sdk.spring</artifactId>
+        <artifactId>mydata-sdk-spring</artifactId>
         <version>${project.version}</version>
       </dependency>
 
@@ -521,5 +521,4 @@
       </build>
     </profile>
   </profiles>
-
 </project>

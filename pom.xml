@@ -4,16 +4,16 @@
   <modelVersion>4.0.0</modelVersion>
   <parent>
     <groupId>de.fraunhofer.iese.mydata</groupId>
-    <artifactId>parent</artifactId>
+    <artifactId>mydata-parent</artifactId>
     <version>5.0.0-SNAPSHOT</version>
     <relativePath>./mydata-parent/pom.xml</relativePath>
   </parent>
 
-  <artifactId>base</artifactId>
+  <artifactId>mydata-base</artifactId>
   <packaging>pom</packaging>
 
-  <name>${project.groupId}:${project.artifactId}</name>
-  <description>MYDATA :: Base project containing all projects</description>
+  <name>MYDATA Base</name>
+  <description>MYDATA Base</description>
 
   <properties>
     <central-publishing-maven-plugin.version>0.12.0</central-publishing-maven-plugin.version>
@@ -21,11 +21,11 @@
 
   <modules>
     <module>mydata-parent</module>
-    <module>core</module>
-    <module>connectors-rest</module>
-    <module>pdp</module>
-    <module>sdk</module>
-    <module>sdk-spring</module>
+    <module>mydata-core</module>
+    <module>mydata-connectors-rest</module>
+    <module>mydata-pdp</module>
+    <module>mydata-sdk</module>
+    <module>mydata-sdk-spring</module>
   </modules>
 
   <build>
@@ -46,23 +46,23 @@
       <dependencies>
         <dependency>
           <groupId>de.fraunhofer.iese.mydata</groupId>
-          <artifactId>core</artifactId>
+          <artifactId>mydata-core</artifactId>
         </dependency>
         <dependency>
           <groupId>de.fraunhofer.iese.mydata</groupId>
-          <artifactId>connectors.rest</artifactId>
+          <artifactId>mydata-connectors-rest</artifactId>
         </dependency>
         <dependency>
           <groupId>de.fraunhofer.iese.mydata</groupId>
-          <artifactId>pdp</artifactId>
+          <artifactId>mydata-pdp</artifactId>
         </dependency>
         <dependency>
           <groupId>de.fraunhofer.iese.mydata</groupId>
-          <artifactId>sdk</artifactId>
+          <artifactId>mydata-sdk</artifactId>
         </dependency>
         <dependency>
           <groupId>de.fraunhofer.iese.mydata</groupId>
-          <artifactId>sdk.spring</artifactId>
+          <artifactId>mydata-sdk-spring</artifactId>
         </dependency>
       </dependencies>
       <build>
@@ -98,7 +98,7 @@
             <configuration>
               <autoPublish>false</autoPublish>
               <deploymentName>MYDATA - ${project.version}</deploymentName>
-              <excludeArtifacts>base</excludeArtifacts>
+              <excludeArtifacts>mydata-base</excludeArtifacts>
               <publishingServerId>maven-central</publishingServerId>
               <waitUntil>validated</waitUntil>
             </configuration>
@@ -107,5 +107,4 @@
       </build>
     </profile>
   </profiles>
-
 </project>
