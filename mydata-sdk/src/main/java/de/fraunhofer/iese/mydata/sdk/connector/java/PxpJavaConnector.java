@@ -22,15 +22,15 @@
 
 package de.fraunhofer.iese.mydata.sdk.connector.java;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.sdk.environment.MyDataEnvironmentManager;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.ComponentType;
-import de.fraunhofer.iese.mydata.component.connector.Connector;
-import de.fraunhofer.iese.mydata.component.health.HealthStatus;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyExecutionPoint;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
-import de.fraunhofer.iese.mydata.policy.decision.ExecuteAction;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.ComponentType;
+import de.fraunhofer.iese.mydata.core.component.connector.Connector;
+import de.fraunhofer.iese.mydata.core.component.health.HealthStatus;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyExecutionPoint;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.policy.decision.ExecuteAction;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

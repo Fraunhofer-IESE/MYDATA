@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.connectors.rest;
 
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;

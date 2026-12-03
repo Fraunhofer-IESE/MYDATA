@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.libtest;
 
-import de.fraunhofer.iese.mydata.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.EventParameter;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.EventSpecification;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.PepServiceDescription;

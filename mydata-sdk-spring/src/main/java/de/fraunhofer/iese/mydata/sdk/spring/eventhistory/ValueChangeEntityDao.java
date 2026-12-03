@@ -22,8 +22,8 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.eventhistory;
 
-import de.fraunhofer.iese.mydata.policy.PolicyId;
-import de.fraunhofer.iese.mydata.policy.event.history.ValueChangeEntity;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.policy.event.history.ValueChangeEntity;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

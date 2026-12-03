@@ -22,15 +22,15 @@
 
 package de.fraunhofer.iese.mydata.pdp.interfaces;
 
-import de.fraunhofer.iese.mydata.policy.Policy;
-import de.fraunhofer.iese.mydata.policy.PolicyId;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.event.history.HistoricEvent;
-import de.fraunhofer.iese.mydata.policy.event.history.HistoricEventParameter;
-import de.fraunhofer.iese.mydata.policy.event.history.HistoricEventTrackItem;
-import de.fraunhofer.iese.mydata.policy.event.history.IEventRepository;
-import de.fraunhofer.iese.mydata.policy.parameter.Parameter;
+import de.fraunhofer.iese.mydata.core.policy.Policy;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.event.history.HistoricEvent;
+import de.fraunhofer.iese.mydata.core.policy.event.history.HistoricEventParameter;
+import de.fraunhofer.iese.mydata.core.policy.event.history.HistoricEventTrackItem;
+import de.fraunhofer.iese.mydata.core.policy.event.history.IEventRepository;
+import de.fraunhofer.iese.mydata.core.policy.parameter.Parameter;
 
 import org.junit.jupiter.api.Test;
 

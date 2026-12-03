@@ -22,9 +22,9 @@
 
 package de.fraunhofer.iese.mydata.sdk.reactive;
 
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyEnforcementPoint;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyEnforcementPoint;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
 
 import io.reactivex.rxjava3.core.Observable;
 import io.reactivex.rxjava3.schedulers.Schedulers;

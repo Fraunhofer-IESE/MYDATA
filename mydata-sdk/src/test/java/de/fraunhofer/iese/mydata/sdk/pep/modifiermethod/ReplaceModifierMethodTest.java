@@ -32,12 +32,12 @@ import de.fraunhofer.iese.mydata.sdk.pep.enforce.JsonPathDecisionEnforcer;
 import de.fraunhofer.iese.mydata.sdk.pep.modifiers.basic.ReplaceModifierMethod;
 import de.fraunhofer.iese.mydata.sdk.pep.testdata.model.Company;
 import de.fraunhofer.iese.mydata.sdk.pep.testdata.model.Information;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.decision.Modifier;
-import de.fraunhofer.iese.mydata.policy.decision.ModifierEngine;
-import de.fraunhofer.iese.mydata.policy.exception.InhibitException;
-import de.fraunhofer.iese.mydata.policy.parameter.Parameter;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.decision.Modifier;
+import de.fraunhofer.iese.mydata.core.policy.decision.ModifierEngine;
+import de.fraunhofer.iese.mydata.core.policy.exception.InhibitException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.Parameter;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;

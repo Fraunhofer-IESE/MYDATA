@@ -26,21 +26,21 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.information.method.InputParameterDescription;
-import de.fraunhofer.iese.mydata.component.information.method.PepInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.information.method.InputParameterDescription;
+import de.fraunhofer.iese.mydata.core.component.information.method.PepInterfaceDescription;
 import de.fraunhofer.iese.mydata.sdk.pep.EventBuilder;
 import de.fraunhofer.iese.mydata.sdk.pep.MockedPdpPmp;
 import de.fraunhofer.iese.mydata.sdk.pep.PolicyEnforcementPoint;
 import de.fraunhofer.iese.mydata.sdk.pep.common.DecisionEnforcer;
 import de.fraunhofer.iese.mydata.sdk.pep.modifiers.string.PasswordModifierMethod;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.decision.DecisionId;
-import de.fraunhofer.iese.mydata.policy.decision.Modifier;
-import de.fraunhofer.iese.mydata.policy.decision.ModifierEngine;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.parameter.ModifierList;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.decision.DecisionId;
+import de.fraunhofer.iese.mydata.core.policy.decision.Modifier;
+import de.fraunhofer.iese.mydata.core.policy.decision.ModifierEngine;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ModifierList;
 
 import org.junit.jupiter.api.Test;
 

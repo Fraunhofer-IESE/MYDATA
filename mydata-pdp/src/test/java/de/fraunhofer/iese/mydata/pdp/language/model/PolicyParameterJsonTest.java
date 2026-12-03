@@ -25,12 +25,12 @@ package de.fraunhofer.iese.mydata.pdp.language.model;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
 import de.fraunhofer.iese.mydata.pdp.test.Address;
 import de.fraunhofer.iese.mydata.pdp.test.User;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
@@ -173,7 +173,7 @@ class PolicyParameterJsonTest {
 
   @Test
   void userInUserOut() throws Exception {
-    final de.fraunhofer.iese.mydata.policy.parameter.Parameter<?> p = this.getUserParameter();
+    final de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<?> p = this.getUserParameter();
 
     // System.err.println(p.getTypeName());
 
@@ -181,8 +181,8 @@ class PolicyParameterJsonTest {
     assertEquals(String.class, p.getValue().getClass());
   }
 
-  private de.fraunhofer.iese.mydata.policy.parameter.Parameter getUserParameter() throws IOException, URISyntaxException {
-    return MyDataEntity.fromJson(this.readResourceFile("unknownParameter.json"), de.fraunhofer.iese.mydata.policy.parameter.Parameter.class);
+  private de.fraunhofer.iese.mydata.core.policy.parameter.Parameter getUserParameter() throws IOException, URISyntaxException {
+    return MyDataEntity.fromJson(this.readResourceFile("unknownParameter.json"), de.fraunhofer.iese.mydata.core.policy.parameter.Parameter.class);
   }
 
   /**

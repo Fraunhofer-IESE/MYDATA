@@ -26,9 +26,9 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import de.fraunhofer.iese.mydata.pdp.language.model.PolicyParameter;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.EventMatchOperator;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
 
 import org.junit.jupiter.api.Test;
 
@@ -48,8 +48,8 @@ class EventMatchOperatorTest {
   @Test
   void whenSameEventsThenMatch() throws Exception {
 
-    final de.fraunhofer.iese.mydata.policy.parameter.Parameter<?> p1 = new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("bla", true);
-    final de.fraunhofer.iese.mydata.policy.parameter.Parameter<?> p2 = new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("blubb", "blub");
+    final de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<?> p1 = new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("bla", true);
+    final de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<?> p2 = new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("blubb", "blub");
 
     final Event e = new Event(new ActionId("urn:action:1:2"), p1, p2);
 
@@ -69,8 +69,8 @@ class EventMatchOperatorTest {
   @Test
   void whenDifferentActionThenFalse() throws Exception {
 
-    final de.fraunhofer.iese.mydata.policy.parameter.Parameter<?> p1 = new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("bla", true);
-    final de.fraunhofer.iese.mydata.policy.parameter.Parameter<?> p2 = new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("blubb", "blub");
+    final de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<?> p1 = new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("bla", true);
+    final de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<?> p2 = new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("blubb", "blub");
 
     final Event e = new Event(new ActionId("urn:action:1:2"), p1, p2);
 
@@ -91,7 +91,7 @@ class EventMatchOperatorTest {
   @Test
   void whenMissingParameterThenFalse() throws Exception {
 
-    final de.fraunhofer.iese.mydata.policy.parameter.Parameter<?> p1 = new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("bla", true);
+    final de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<?> p1 = new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("bla", true);
 
     final Event e = new Event(new ActionId("urn:action:1:2"), p1);
 

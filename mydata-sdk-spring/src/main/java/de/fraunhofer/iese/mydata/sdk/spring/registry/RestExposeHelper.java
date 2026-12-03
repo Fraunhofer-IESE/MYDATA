@@ -22,9 +22,9 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.registry;
 
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.interfaces.IMyDataComponent;
-import de.fraunhofer.iese.mydata.exception.ConflictingResourceException;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IMyDataComponent;
+import de.fraunhofer.iese.mydata.core.exception.ConflictingResourceException;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

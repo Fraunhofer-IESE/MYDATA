@@ -25,10 +25,10 @@ package de.fraunhofer.iese.mydata.pdp.language.model;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
 
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
@@ -82,7 +82,7 @@ public class PolicyParameterTest {
     return Arrays.asList(new Object[][] {
         {
             new NumberEvent("name", 34d), new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("name", 34)),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("name", 34)),
             34, null
         }, {
             new NumberEvent("name", 34d), new Event(new ActionId("urn:action:te:st")), 34.0, null
@@ -90,17 +90,17 @@ public class PolicyParameterTest {
             new NumberEvent("name", 34d), null, 34.0, null
         }, {
             new NumberEvent("name", null), new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("name", 34)),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("name", 34)),
             34, null
         }, {
             new StringEvent("name"),
             new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("name", 34)),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("name", 34)),
             34.0, EvaluationUndecidableException.class
         }, {
             new StringEvent("firstname"),
             new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("name", 34)),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("name", 34)),
             34, EvaluationUndecidableException.class
         }
     });

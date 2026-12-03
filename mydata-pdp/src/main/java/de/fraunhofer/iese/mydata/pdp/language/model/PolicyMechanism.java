@@ -24,9 +24,9 @@ package de.fraunhofer.iese.mydata.pdp.language.model;
 
 import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.ExecuteFunction;
 import de.fraunhofer.iese.mydata.pdp.language.parser.PolicyVisitor;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
 
 import jakarta.xml.bind.annotation.XmlAttribute;
 import jakarta.xml.bind.annotation.XmlElement;

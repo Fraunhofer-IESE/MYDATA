@@ -22,27 +22,27 @@
 
 package de.fraunhofer.iese.mydata.pdp;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.connector.ConnectorFactory;
-import de.fraunhofer.iese.mydata.component.health.HealthStatus;
-import de.fraunhofer.iese.mydata.component.health.Status;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.exception.ResourceUpdateException;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.connector.ConnectorFactory;
+import de.fraunhofer.iese.mydata.core.component.health.HealthStatus;
+import de.fraunhofer.iese.mydata.core.component.health.Status;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.ResourceUpdateException;
 import de.fraunhofer.iese.mydata.pdp.interfaces.IPolicyStore;
 import de.fraunhofer.iese.mydata.pdp.language.model.Policy;
 import de.fraunhofer.iese.mydata.pdp.language.parser.PolicyTransformer;
 import de.fraunhofer.iese.mydata.pdp.utils.ConnectorCache;
 import de.fraunhofer.iese.mydata.pdp.utils.PipOperatorCache;
 import de.fraunhofer.iese.mydata.pdp.utils.PolicyStoreMapMatching;
-import de.fraunhofer.iese.mydata.policy.PolicyDeployableGroup;
-import de.fraunhofer.iese.mydata.policy.PolicyId;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.event.history.IEventRepository;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.policy.PolicyDeployableGroup;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.event.history.IEventRepository;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -230,7 +230,7 @@ public class PolicyDecisionPoint implements IPolicyDecisionPoint {
    * deploy(de.fraunhofer.iese.mydata.api.policy.identifier.String, java.lang.String)
    */
   @Override
-  public boolean deploy(de.fraunhofer.iese.mydata.policy.Policy p, ZoneId zoneId)
+  public boolean deploy(de.fraunhofer.iese.mydata.core.policy.Policy p, ZoneId zoneId)
       throws IOException {
     if (!this.validatePolicyAndZone(zoneId, p)) {
       return false;
@@ -250,7 +250,7 @@ public class PolicyDecisionPoint implements IPolicyDecisionPoint {
 
   @SuppressWarnings("BooleanMethodIsAlwaysInverted")
   private boolean validatePolicyAndZone(ZoneId zoneId,
-      de.fraunhofer.iese.mydata.policy.Policy policy) {
+      de.fraunhofer.iese.mydata.core.policy.Policy policy) {
     try {
       MyDataEntity.validateAndNullCheck(policy, PolicyDeployableGroup.class, Default.class);
     } catch (final InvalidEntityException e) {
@@ -265,7 +265,7 @@ public class PolicyDecisionPoint implements IPolicyDecisionPoint {
     return true;
   }
 
-  private boolean deployPolicy(de.fraunhofer.iese.mydata.policy.Policy p, ZoneId zoneId) {
+  private boolean deployPolicy(de.fraunhofer.iese.mydata.core.policy.Policy p, ZoneId zoneId) {
     try {
       LOG.debug("Start transforming policy: [{}]", p.getPolicyId());
       final Policy policy = new PolicyTransformer().fromCoreToPdp(p);
@@ -416,7 +416,7 @@ public class PolicyDecisionPoint implements IPolicyDecisionPoint {
       this.policyStore.removePolicy(policyId);
       LOG.info("Policy revocation successful [{}].", policyId);
       if (this.eventRepository != null) {
-        final de.fraunhofer.iese.mydata.policy.Policy p = new de.fraunhofer.iese.mydata.policy.Policy();
+        final de.fraunhofer.iese.mydata.core.policy.Policy p = new de.fraunhofer.iese.mydata.core.policy.Policy();
         p.setPolicyId(policyId);
         this.eventRepository.policyRevoked(p);
       }
@@ -483,7 +483,7 @@ public class PolicyDecisionPoint implements IPolicyDecisionPoint {
   }
 
   @Override
-  public boolean updatePolicy(de.fraunhofer.iese.mydata.policy.Policy p, ZoneId zoneId)
+  public boolean updatePolicy(de.fraunhofer.iese.mydata.core.policy.Policy p, ZoneId zoneId)
       throws IOException, ResourceUpdateException {
     if (!this.validatePolicyAndZone(zoneId, p)) {
       return false;
@@ -509,7 +509,7 @@ public class PolicyDecisionPoint implements IPolicyDecisionPoint {
   }
 
   @Override
-  public boolean updatePolicyAndId(de.fraunhofer.iese.mydata.policy.Policy policyWithNewId,
+  public boolean updatePolicyAndId(de.fraunhofer.iese.mydata.core.policy.Policy policyWithNewId,
       ZoneId zoneId, PolicyId oldPolicyId) throws IOException, ResourceUpdateException {
     if (!this.validatePolicyAndZone(zoneId, policyWithNewId)) {
       return false;

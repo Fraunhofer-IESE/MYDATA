@@ -116,7 +116,7 @@ class PolicyXmlParser implements IPolicyParser {
     }
     // TODO this is done to translate old policy language policies to new policy
     // language version, should be removed?
-    final de.fraunhofer.iese.mydata.policy.Policy corePolicyInstance = new de.fraunhofer.iese.mydata.policy.Policy(
+    final de.fraunhofer.iese.mydata.core.policy.Policy corePolicyInstance = new de.fraunhofer.iese.mydata.core.policy.Policy(
         document);
     try (final StringReader stringReader = new StringReader(corePolicyInstance.getContent())) {
       final Policy policy = (Policy) this.jaxbUnmarshaller.unmarshal(stringReader);

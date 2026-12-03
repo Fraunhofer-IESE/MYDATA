@@ -34,11 +34,11 @@ import static org.mockito.Mockito.when;
 import de.fraunhofer.iese.mydata.pdp.interfaces.IPolicyStore;
 import de.fraunhofer.iese.mydata.pdp.language.model.Policy;
 import de.fraunhofer.iese.mydata.pdp.language.model.PolicyMechanism;
-import de.fraunhofer.iese.mydata.policy.PolicyId;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.ConflictingPolicyException;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.ConflictingPolicyException;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
 
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeEach;

@@ -33,7 +33,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertInstanceOf;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
 import de.fraunhofer.iese.mydata.pdp.language.model.BooleanEvent;
 import de.fraunhofer.iese.mydata.pdp.language.model.Policy;
 import de.fraunhofer.iese.mydata.pdp.language.model.PolicyConstant;
@@ -56,8 +56,8 @@ import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.OrFunction;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.PipOperator;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.RegexFunction;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.number.SizeFunction;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
 
 import org.junit.jupiter.api.Test;
 

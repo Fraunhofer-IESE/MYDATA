@@ -22,11 +22,11 @@
 
 package de.fraunhofer.iese.mydata.connectors.rest;
 
-import de.fraunhofer.iese.mydata.component.ComponentType;
-import de.fraunhofer.iese.mydata.component.connector.Authentication;
-import de.fraunhofer.iese.mydata.component.connector.Connector;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyExecutionPoint;
-import de.fraunhofer.iese.mydata.policy.decision.ExecuteAction;
+import de.fraunhofer.iese.mydata.core.component.ComponentType;
+import de.fraunhofer.iese.mydata.core.component.connector.Authentication;
+import de.fraunhofer.iese.mydata.core.component.connector.Connector;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyExecutionPoint;
+import de.fraunhofer.iese.mydata.core.policy.decision.ExecuteAction;
 
 import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpEntity;

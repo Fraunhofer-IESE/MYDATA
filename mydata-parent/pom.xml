@@ -8,8 +8,8 @@
   <packaging>pom</packaging>
   <version>5.0.0-SNAPSHOT</version>
 
-  <name>MYDATA :: Parent</name>
-  <description>MYDATA mydata-parent — Parent POM: dependency and plugin management only.</description>
+  <name>MYDATA Parent</name>
+  <description>MYDATA Parent</description>
   <url>https://github.com/Fraunhofer-IESE/MYDATA</url>
 
   <licenses>

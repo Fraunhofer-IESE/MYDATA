@@ -12,8 +12,8 @@
 
   <artifactId>mydata-sdk-spring</artifactId>
   <packaging>jar</packaging>
-  <name>MYDATA :: SDK Spring</name>
-  <description>MYDATA mydata-sdk-spring — Spring Boot integration of the SDK (auto-configuration, framework glue).</description>
+  <name>MYDATA SDK Spring</name>
+  <description>MYDATA SDK Spring</description>
 
   <dependencies>
     <dependency>

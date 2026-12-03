@@ -22,8 +22,8 @@
 
 package de.fraunhofer.iese.mydata.sdk.internal;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
 
 import java.util.Optional;
 

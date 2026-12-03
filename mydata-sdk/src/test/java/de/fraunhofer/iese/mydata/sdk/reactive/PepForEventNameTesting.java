@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.reactive;
 
-import de.fraunhofer.iese.mydata.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.EventSpecification;
 
 import io.reactivex.rxjava3.core.Observable;

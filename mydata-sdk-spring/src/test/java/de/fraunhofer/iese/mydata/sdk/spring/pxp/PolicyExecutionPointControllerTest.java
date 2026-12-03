@@ -22,14 +22,14 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.pxp;
 
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.health.HealthStatus;
-import de.fraunhofer.iese.mydata.component.health.Status;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyExecutionPoint;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.health.HealthStatus;
+import de.fraunhofer.iese.mydata.core.component.health.Status;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyExecutionPoint;
 import de.fraunhofer.iese.mydata.sdk.internal.IMyDataEnvironmentFullFace;
-import de.fraunhofer.iese.mydata.policy.decision.ExecuteAction;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.policy.decision.ExecuteAction;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 import de.fraunhofer.iese.mydata.sdk.spring.registry.RestExposeHelper;
 
 import org.junit.Assert;

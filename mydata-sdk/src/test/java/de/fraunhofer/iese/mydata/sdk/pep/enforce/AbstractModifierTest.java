@@ -24,13 +24,13 @@ package de.fraunhofer.iese.mydata.sdk.pep.enforce;
 
 import static org.mockito.Mockito.doReturn;
 
-import de.fraunhofer.iese.mydata.component.interfaces.IBasicManagementService;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IBasicManagementService;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
 import de.fraunhofer.iese.mydata.sdk.internal.IMyDataEnvironmentFullFace;
 import de.fraunhofer.iese.mydata.sdk.pep.MockedPdpPmp;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.mockito.Mockito;

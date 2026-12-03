@@ -25,7 +25,7 @@ package de.fraunhofer.iese.mydata.sdk.internal;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

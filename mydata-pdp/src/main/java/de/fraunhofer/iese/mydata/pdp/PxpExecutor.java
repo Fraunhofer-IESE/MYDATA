@@ -22,19 +22,19 @@
 
 package de.fraunhofer.iese.mydata.pdp;
 
-import de.fraunhofer.iese.mydata.component.information.method.InputParameterDescription;
-import de.fraunhofer.iese.mydata.component.information.method.MethodInterfaceDescription;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyExecutionPoint;
+import de.fraunhofer.iese.mydata.core.component.information.method.InputParameterDescription;
+import de.fraunhofer.iese.mydata.core.component.information.method.MethodInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyExecutionPoint;
 import de.fraunhofer.iese.mydata.pdp.language.model.PolicyParameter;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.IFunction;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.ExecuteFunction;
-import de.fraunhofer.iese.mydata.policy.decision.ExecuteAction;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
-import de.fraunhofer.iese.mydata.policy.parameter.Parameter;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.policy.decision.ExecuteAction;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.parameter.Parameter;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

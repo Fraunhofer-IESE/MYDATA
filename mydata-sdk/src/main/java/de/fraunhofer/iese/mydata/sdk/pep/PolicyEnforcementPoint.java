@@ -22,16 +22,16 @@
 
 package de.fraunhofer.iese.mydata.sdk.pep;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.information.PepComponentInformation;
-import de.fraunhofer.iese.mydata.component.information.method.MethodInterfaceDescription;
-import de.fraunhofer.iese.mydata.component.information.method.PepInterfaceDescription;
-import de.fraunhofer.iese.mydata.exception.ConflictingResourceException;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
-import de.fraunhofer.iese.mydata.exception.ResourceUpdateException;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.information.PepComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.information.method.MethodInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.component.information.method.PepInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.exception.ConflictingResourceException;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.exception.ResourceUpdateException;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
 import de.fraunhofer.iese.mydata.sdk.pep.common.DecisionEnforcer;
 
 import org.slf4j.Logger;

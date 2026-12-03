@@ -97,7 +97,7 @@ If you choose to use it without Spring, please adapt the following configuration
 
 Version Property to add in the `properties` Section of your `pom.xml`:
 ```xml
-<mydata.version>5.0.0-SNAPSHOT</mydata.version>
+<mydata.version>5.0.0</mydata.version>
 ```
 
 Dependency to add in the `dependencies` Section
@@ -144,7 +144,15 @@ To use the MYDATA Control Technologies Library with Spring Boot, define the `myd
 </dependency>
 ```
 
-The starter includes `mydata-sdk`, `mydata-pdp`, and `spring-boot-starter-data-jpa` transitively.
+The starter includes `mydata-sdk` and `spring-boot-starter-data-jpa` transitively. `mydata-pdp` is optional and is therefore not included automatically; applications using one of the local modes must add it explicitly:
+
+```xml
+<dependency>
+    <groupId>de.fraunhofer.iese.mydata</groupId>
+    <artifactId>mydata-pdp</artifactId>
+    <version>${mydata.version}</version>
+</dependency>
+```
 Spring Boot may therefore auto-configure a data source even without Event History; provide a suitable JDBC driver and data source configuration, or disable data source auto-configuration if it is not needed.
 For cloud-sync mode, cloud mode, or remote components accessible via HTTP, add `mydata-connectors-rest` as described above.
 
@@ -395,8 +403,6 @@ You just need to declare its interface with the according annotations:
 
 **Declare a custom reactive PEP**
 ```java
-import io.reactivex.rxjava3.core.Observable;
-
 @Modifiers // add all available modifiers
 public interface MyPep {
   @EventSpecification(action = "my-action")
@@ -731,7 +737,7 @@ public class MyApplication {
 > **ℹ️ NOTE**
 > Event History feature uses a database.
 > The starter includes `org.springframework.boot:spring-boot-starter-data-jpa`; add a database driver and [configure the database connection](#configuration-of-the-library-applicationyml).
-> Event History is only meaningful in combination with one of our local modes; `mydata-sdk-spring` includes the required `mydata-pdp` dependency.
+> Event History is only meaningful in combination with one of our local modes; applications in local mode must explicitly add `mydata-pdp` (see [Configuration with Spring](#configuration-with-spring)).
 >
 > **⚠️ WARNING**
 > When using the Event History feature, make sure to properly configure your database settings.
@@ -757,8 +763,6 @@ Inside those packages, the mechanism will look for Interfaces annotated with `@P
 
 **Annotate your PEPs so they can be found**
 ```java
-import io.reactivex.rxjava3.core.Observable;
-
 @PepServiceDescription(componentName = "my-pep")
 @Modifiers // add all available modifiers
 public interface MyPep {

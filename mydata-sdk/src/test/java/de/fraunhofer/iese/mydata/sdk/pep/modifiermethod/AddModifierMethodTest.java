@@ -27,12 +27,12 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import de.fraunhofer.iese.mydata.sdk.pep.common.DecisionEnforcer;
 import de.fraunhofer.iese.mydata.sdk.pep.enforce.JsonPathDecisionEnforcer;
 import de.fraunhofer.iese.mydata.sdk.pep.modifiers.arithmetic.AddModifierMethod;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.decision.Modifier;
-import de.fraunhofer.iese.mydata.policy.decision.ModifierEngine;
-import de.fraunhofer.iese.mydata.policy.exception.InhibitException;
-import de.fraunhofer.iese.mydata.policy.parameter.Parameter;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.decision.Modifier;
+import de.fraunhofer.iese.mydata.core.policy.decision.ModifierEngine;
+import de.fraunhofer.iese.mydata.core.policy.exception.InhibitException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.Parameter;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 import de.fraunhofer.iese.mydata.sdk.utils.DataStruct;
 
 import org.junit.jupiter.api.Test;

@@ -22,11 +22,11 @@
 
 package de.fraunhofer.iese.mydata.pdp.interfaces;
 
-import de.fraunhofer.iese.mydata.component.information.method.MethodInterfaceDescription;
-import de.fraunhofer.iese.mydata.component.interfaces.IBasicManagementService;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyExecutionPoint;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyInformationPoint;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.component.information.method.MethodInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IBasicManagementService;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyExecutionPoint;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyInformationPoint;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 /**
  * This defines a general interface for a connector cache.

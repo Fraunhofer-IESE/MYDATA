@@ -25,14 +25,14 @@ package de.fraunhofer.iese.mydata.sdk.spring.pxp;
 import static org.springframework.http.HttpStatus.OK;
 import static org.springframework.http.MediaType.APPLICATION_JSON_VALUE;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.health.HealthStatus;
-import de.fraunhofer.iese.mydata.component.health.Status;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyExecutionPoint;
-import de.fraunhofer.iese.mydata.policy.decision.ExecuteAction;
-import de.fraunhofer.iese.mydata.policy.exception.InformationUndeterminableException;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.health.HealthStatus;
+import de.fraunhofer.iese.mydata.core.component.health.Status;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyExecutionPoint;
+import de.fraunhofer.iese.mydata.core.policy.decision.ExecuteAction;
+import de.fraunhofer.iese.mydata.core.policy.exception.InformationUndeterminableException;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
 import de.fraunhofer.iese.mydata.sdk.spring.registry.RestExposeHelper;
 
 import org.slf4j.Logger;

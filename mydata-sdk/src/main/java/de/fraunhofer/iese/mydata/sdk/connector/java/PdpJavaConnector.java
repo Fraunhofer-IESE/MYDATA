@@ -22,25 +22,25 @@
 
 package de.fraunhofer.iese.mydata.sdk.connector.java;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.sdk.environment.MyDataEnvironmentManager;
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.ComponentType;
-import de.fraunhofer.iese.mydata.component.connector.Authentication;
-import de.fraunhofer.iese.mydata.component.connector.Connector;
-import de.fraunhofer.iese.mydata.component.health.HealthStatus;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
-import de.fraunhofer.iese.mydata.exception.ResourceUpdateException;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.ComponentType;
+import de.fraunhofer.iese.mydata.core.component.connector.Authentication;
+import de.fraunhofer.iese.mydata.core.component.connector.Connector;
+import de.fraunhofer.iese.mydata.core.component.health.HealthStatus;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.exception.ResourceUpdateException;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager;
 import de.fraunhofer.iese.mydata.sdk.internal.TechnicalAccessGranter;
-import de.fraunhofer.iese.mydata.policy.Policy;
-import de.fraunhofer.iese.mydata.policy.PolicyId;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.ConflictingPolicyException;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.policy.Policy;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.ConflictingPolicyException;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import com.google.gson.reflect.TypeToken;
 

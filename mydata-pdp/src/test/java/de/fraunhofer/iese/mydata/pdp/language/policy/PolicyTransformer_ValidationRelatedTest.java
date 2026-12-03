@@ -24,10 +24,10 @@ package de.fraunhofer.iese.mydata.pdp.language.policy;
 
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
 import de.fraunhofer.iese.mydata.pdp.language.parser.PolicyTransformer;
-import de.fraunhofer.iese.mydata.policy.Policy;
+import de.fraunhofer.iese.mydata.core.policy.Policy;
 
 import java.io.IOException;
 

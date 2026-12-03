@@ -22,8 +22,8 @@
 
 package de.fraunhofer.iese.mydata.sdk.pmp.cache;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.policy.Policy;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.policy.Policy;
 
 import org.apache.commons.lang3.StringUtils;
 import org.slf4j.Logger;

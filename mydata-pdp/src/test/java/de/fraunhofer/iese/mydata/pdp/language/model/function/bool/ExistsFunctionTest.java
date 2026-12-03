@@ -27,10 +27,10 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import de.fraunhofer.iese.mydata.pdp.language.model.PolicyConstant;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.EMultiFunctionMode;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
 
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
@@ -99,14 +99,14 @@ public class ExistsFunctionTest {
                 "bla"
             },
             new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("bla", "blubb")),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("bla", "blubb")),
             true, null, EMultiFunctionMode.EXACTLY_ONE
         }, {
             new String[] {
                 "blubb"
             },
             new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("bla", "blubb")),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("bla", "blubb")),
             false, null, EMultiFunctionMode.ALL
         }, {
             new String[] {
@@ -119,14 +119,14 @@ public class ExistsFunctionTest {
                 "blubb", "bla"
             },
             new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("bla", "blubb")),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("bla", "blubb")),
             true, null, EMultiFunctionMode.EXACTLY_ONE
         }, {
             new String[] {
                 "blubb", "bla", "bla"
             },
             new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("bla", "blubb")),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("bla", "blubb")),
             false, null, EMultiFunctionMode.EXACTLY_ONE
         },
 
@@ -135,28 +135,28 @@ public class ExistsFunctionTest {
                 "blubb", "bla"
             },
             new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("bla", "blubb")),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("bla", "blubb")),
             true, null, EMultiFunctionMode.AT_LEAST_ONE
         }, {
             new String[] {
                 "blubb", "234", "123"
             },
             new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("bla", "blubb")),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("bla", "blubb")),
             false, null, EMultiFunctionMode.AT_LEAST_ONE
         }, {
             new String[] {
                 "blubb", "bla"
             },
             new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("bla", "blubb")),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("bla", "blubb")),
             false, null, EMultiFunctionMode.NONE
         }, {
             new String[] {
                 "blubb", "234"
             },
             new Event(new ActionId("urn:action:te:st"),
-                new de.fraunhofer.iese.mydata.policy.parameter.Parameter<>("bla", "blubb")),
+                new de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<>("bla", "blubb")),
             true, null, EMultiFunctionMode.NONE
         },
     });

@@ -29,8 +29,8 @@ import de.fraunhofer.iese.mydata.pdp.Evaluation;
 import de.fraunhofer.iese.mydata.pdp.language.model.PolicyConstant;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.EMultiFunctionMode;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.IFunction;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
 
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;

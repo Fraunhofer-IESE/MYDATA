@@ -22,15 +22,15 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.autoconfiguration;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.sdk.environment.MyDataEnvironmentManager;
-import de.fraunhofer.iese.mydata.sdk.environment.OperationalMode;
-import de.fraunhofer.iese.mydata.client.ClientId;
-import de.fraunhofer.iese.mydata.component.connector.OAuthCredentials;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyEnforcementPoint;
-import de.fraunhofer.iese.mydata.exception.InitializationException;
+import de.fraunhofer.iese.mydata.core.client.ClientId;
+import de.fraunhofer.iese.mydata.core.component.connector.OAuthCredentials;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyEnforcementPoint;
+import de.fraunhofer.iese.mydata.core.exception.InitializationException;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager;
+import de.fraunhofer.iese.mydata.sdk.OperationalMode;
 import de.fraunhofer.iese.mydata.sdk.internal.IMyDataEnvironmentInitializer;
-import de.fraunhofer.iese.mydata.policy.event.history.IEventRepository;
+import de.fraunhofer.iese.mydata.core.policy.event.history.IEventRepository;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

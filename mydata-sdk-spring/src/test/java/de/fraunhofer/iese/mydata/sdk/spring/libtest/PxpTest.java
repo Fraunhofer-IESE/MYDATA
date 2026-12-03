@@ -22,18 +22,18 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.libtest;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.sdk.environment.MyDataEnvironmentManager;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager;
 import de.fraunhofer.iese.mydata.sdk.spring.eventhistory.EnableEventHistory;
-import de.fraunhofer.iese.mydata.exception.ConflictingResourceException;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
-import de.fraunhofer.iese.mydata.exception.ResourceUpdateException;
-import de.fraunhofer.iese.mydata.policy.Policy;
-import de.fraunhofer.iese.mydata.policy.PolicyId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.exception.InhibitException;
+import de.fraunhofer.iese.mydata.core.exception.ConflictingResourceException;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.exception.ResourceUpdateException;
+import de.fraunhofer.iese.mydata.core.policy.Policy;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.exception.InhibitException;
 import de.fraunhofer.iese.mydata.sdk.util.MyDataUtil;
 
 import org.junit.AfterClass;

@@ -22,8 +22,8 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.eventhistory;
 
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.history.HistoricEvent;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.history.HistoricEvent;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.transaction.annotation.Transactional;

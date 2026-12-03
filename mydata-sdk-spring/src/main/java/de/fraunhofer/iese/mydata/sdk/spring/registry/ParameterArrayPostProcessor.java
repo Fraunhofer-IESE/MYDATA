@@ -22,8 +22,8 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.registry;
 
-import de.fraunhofer.iese.mydata.component.information.method.MethodInterfaceDescription;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.component.information.method.MethodInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 
 import java.lang.reflect.Method;
 

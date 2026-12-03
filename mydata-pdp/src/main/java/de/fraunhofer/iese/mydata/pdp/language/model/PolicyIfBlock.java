@@ -44,8 +44,8 @@ import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.TimeFunction;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.ValueChangedFunction;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.XorFunction;
 import de.fraunhofer.iese.mydata.pdp.language.parser.PolicyVisitor;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
 
 import jakarta.xml.bind.annotation.XmlElement;
 import jakarta.xml.bind.annotation.XmlElements;

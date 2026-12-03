@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.pep.common;
 
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 
 import com.jayway.jsonpath.DocumentContext;
 

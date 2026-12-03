@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.pdp.language.model.function.bool;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
 import de.fraunhofer.iese.mydata.pdp.PolicyDecisionPoint;
 import de.fraunhofer.iese.mydata.pdp.language.model.EventOccurrence;
 import de.fraunhofer.iese.mydata.pdp.language.model.OccurrenceTime;
@@ -30,14 +30,14 @@ import de.fraunhofer.iese.mydata.pdp.language.model.PolicyConstant;
 import de.fraunhofer.iese.mydata.pdp.language.model.PolicyParameter;
 import de.fraunhofer.iese.mydata.pdp.language.model.When;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.IFunction;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.event.history.HistoricEvent;
-import de.fraunhofer.iese.mydata.policy.event.history.HistoricEventParameter;
-import de.fraunhofer.iese.mydata.policy.event.history.IEventRepository;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
-import de.fraunhofer.iese.mydata.policy.time.TimeUtil;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.event.history.HistoricEvent;
+import de.fraunhofer.iese.mydata.core.policy.event.history.HistoricEventParameter;
+import de.fraunhofer.iese.mydata.core.policy.event.history.IEventRepository;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.time.TimeUtil;
 
 import jakarta.xml.bind.annotation.XmlAttribute;
 import lombok.Getter;

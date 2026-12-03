@@ -22,18 +22,18 @@
 
 package de.fraunhofer.iese.mydata.sdk.reactive;
 
-import de.fraunhofer.iese.mydata.component.ComponentType;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyEnforcementPoint;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.component.ComponentType;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyEnforcementPoint;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.EventParameter;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.EventSpecification;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.IncorrectPepDescriptionError;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.RxPep;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.RxPepState;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import io.reactivex.rxjava3.core.Observable;
 import io.reactivex.rxjava3.schedulers.Schedulers;

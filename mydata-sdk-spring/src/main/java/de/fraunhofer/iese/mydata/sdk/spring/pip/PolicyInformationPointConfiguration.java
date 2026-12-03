@@ -22,9 +22,9 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.pip;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
 import de.fraunhofer.iese.mydata.sdk.spring.autoconfiguration.MyDataConfigurationProperties;
-import de.fraunhofer.iese.mydata.component.ComponentType;
+import de.fraunhofer.iese.mydata.core.component.ComponentType;
 import de.fraunhofer.iese.mydata.sdk.spring.registry.ComponentServicePostProcessor;
 import de.fraunhofer.iese.mydata.sdk.spring.registry.RestExposeHelper;
 

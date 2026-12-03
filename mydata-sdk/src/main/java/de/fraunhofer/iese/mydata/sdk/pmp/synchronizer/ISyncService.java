@@ -22,9 +22,9 @@
 
 package de.fraunhofer.iese.mydata.sdk.pmp.synchronizer;
 
-import de.fraunhofer.iese.mydata.component.information.PepComponentInformation;
-import de.fraunhofer.iese.mydata.component.information.PipComponentInformation;
-import de.fraunhofer.iese.mydata.component.information.PxpComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.information.PepComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.information.PipComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.information.PxpComponentInformation;
 
 /**
  * This interface encapsulates the synchronization of policies, timers and componentInformation.

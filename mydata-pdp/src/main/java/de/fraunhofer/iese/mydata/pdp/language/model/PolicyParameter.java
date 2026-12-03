@@ -57,9 +57,9 @@ import de.fraunhofer.iese.mydata.pdp.language.model.function.number.MultFunction
 import de.fraunhofer.iese.mydata.pdp.language.model.function.number.SizeFunction;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.string.ConcatFunction;
 import de.fraunhofer.iese.mydata.pdp.language.parser.PolicyVisitor;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
 
 import jakarta.xml.bind.annotation.XmlAttribute;
 import jakarta.xml.bind.annotation.XmlElement;

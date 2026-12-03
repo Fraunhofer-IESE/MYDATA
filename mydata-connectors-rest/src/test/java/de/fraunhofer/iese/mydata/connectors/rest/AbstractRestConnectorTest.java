@@ -26,12 +26,12 @@ import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.equalTo;
 import static org.hamcrest.Matchers.instanceOf;
 
-import de.fraunhofer.iese.mydata.client.ClientId;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.connector.OAuthCredentials;
-import de.fraunhofer.iese.mydata.component.health.HealthStatus;
-import de.fraunhofer.iese.mydata.component.health.Status;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.client.ClientId;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.connector.OAuthCredentials;
+import de.fraunhofer.iese.mydata.core.component.health.HealthStatus;
+import de.fraunhofer.iese.mydata.core.component.health.Status;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
 
 import org.apache.hc.core5.http.NameValuePair;
 import org.junit.jupiter.api.Assertions;

@@ -22,21 +22,21 @@
 
 package de.fraunhofer.iese.mydata.sdk.reactive;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.ComponentType;
-import de.fraunhofer.iese.mydata.component.information.method.InputParameterDescription;
-import de.fraunhofer.iese.mydata.component.information.method.MethodInterfaceDescription;
-import de.fraunhofer.iese.mydata.component.information.method.PepInterfaceDescription;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.ComponentType;
+import de.fraunhofer.iese.mydata.core.component.information.method.InputParameterDescription;
+import de.fraunhofer.iese.mydata.core.component.information.method.MethodInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.component.information.method.PepInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
 import de.fraunhofer.iese.mydata.sdk.pep.PolicyEnforcementPoint;
 import de.fraunhofer.iese.mydata.sdk.pep.common.DecisionEnforcer;
 import de.fraunhofer.iese.mydata.sdk.pep.common.ModifierMethod;
 import de.fraunhofer.iese.mydata.sdk.pep.enforce.JsonPathDecisionEnforcer;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.EventParameter;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.EventSpecification;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.IncorrectPepDescriptionError;
@@ -46,7 +46,7 @@ import de.fraunhofer.iese.mydata.sdk.reactive.common.PepType;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.RxPep;
 import de.fraunhofer.iese.mydata.sdk.registry.ActionDescription;
 import de.fraunhofer.iese.mydata.sdk.registry.ActionParameterDescription;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 import de.fraunhofer.iese.mydata.sdk.util.ModifierMethodDiscoveryUtil;
 
 import io.reactivex.rxjava3.core.Observable;

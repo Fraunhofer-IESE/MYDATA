@@ -26,10 +26,10 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.fail;
 
 import de.fraunhofer.iese.mydata.sdk.util.DataFactory;
-import de.fraunhofer.iese.mydata.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
 import de.fraunhofer.iese.mydata.sdk.pep.PolicyEnforcementPoint;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.InhibitException;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.InhibitException;
 import de.fraunhofer.iese.mydata.sdk.reactive.ReactivePep;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.RxPep;
 

@@ -22,19 +22,19 @@
 
 package de.fraunhofer.iese.mydata.sdk.pep;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.health.HealthStatus;
-import de.fraunhofer.iese.mydata.component.health.Status;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyEnforcementPoint;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.health.HealthStatus;
+import de.fraunhofer.iese.mydata.core.component.health.Status;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyEnforcementPoint;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
 import de.fraunhofer.iese.mydata.sdk.internal.TechnicalAccessGranter;
 import de.fraunhofer.iese.mydata.sdk.pep.common.DecisionEnforcer;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.exception.InhibitException;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.exception.InhibitException;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

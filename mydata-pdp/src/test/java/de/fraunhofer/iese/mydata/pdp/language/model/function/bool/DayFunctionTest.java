@@ -24,11 +24,11 @@ package de.fraunhofer.iese.mydata.pdp.language.model.function.bool;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
-import de.fraunhofer.iese.mydata.policy.time.TimeUtil;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.policy.time.TimeUtil;
 
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;

@@ -161,9 +161,7 @@ The reactive type comes from `io.reactivex.rxjava3.core.Observable`.
 The DocumentationAPI for `RxPEP` looks as follows:
 
 ```java
-import io.reactivex.rxjava3.core.Observable;
-
-@Modifiers(packageNames = {"de.fraunhofer.iese.mydata.sdk.pep.modifiers.basic", "de.fraunhofer.iese.mydata.sdk.pep.modifiers.string", "de.fraunhofer.iese.mydata.sdk.pep.modifiers.arithmetic"}, classNames = { AddModifierMethod.class })
+@Modifiers(packageNames = {"de.fraunhofer.iese.mydata.sdk.pep.modifiers.basic"}, classNames = { AddModifierMethod.class })
 public interface RxPEPDocumentationAPI {
 
   // arguments user and address will be used as parameter in event

@@ -10,8 +10,8 @@
   </parent>
 
   <artifactId>mydata-sdk</artifactId>
-  <name>MYDATA :: SDK</name>
-  <description>MYDATA mydata-sdk — Java client SDK: PEP, PMP, PIP support, reactive API, environments, plain-java connectors.</description>
+  <name>MYDATA SDK</name>
+  <description>MYDATA SDK</description>
   <packaging>jar</packaging>
 
   <dependencies>

@@ -22,17 +22,17 @@
 
 package de.fraunhofer.iese.mydata.sdk.pmp.synchronizer;
 
-import de.fraunhofer.iese.mydata.component.information.PepComponentInformation;
-import de.fraunhofer.iese.mydata.component.information.PipComponentInformation;
-import de.fraunhofer.iese.mydata.component.information.PxpComponentInformation;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
-import de.fraunhofer.iese.mydata.exception.ResourceUpdateException;
-import de.fraunhofer.iese.mydata.policy.IPolicyService;
-import de.fraunhofer.iese.mydata.policy.Policy;
-import de.fraunhofer.iese.mydata.policy.PolicyId;
-import de.fraunhofer.iese.mydata.timer.ITimerService;
-import de.fraunhofer.iese.mydata.timer.Timer;
-import de.fraunhofer.iese.mydata.timer.TimerId;
+import de.fraunhofer.iese.mydata.core.component.information.PepComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.information.PipComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.information.PxpComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.exception.ResourceUpdateException;
+import de.fraunhofer.iese.mydata.core.policy.IPolicyService;
+import de.fraunhofer.iese.mydata.core.policy.Policy;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.timer.ITimerService;
+import de.fraunhofer.iese.mydata.core.timer.Timer;
+import de.fraunhofer.iese.mydata.core.timer.TimerId;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

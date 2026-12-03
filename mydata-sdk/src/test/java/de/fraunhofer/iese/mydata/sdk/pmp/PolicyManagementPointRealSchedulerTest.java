@@ -22,13 +22,13 @@
 
 package de.fraunhofer.iese.mydata.sdk.pmp;
 
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.connector.ConnectorFactory;
-import de.fraunhofer.iese.mydata.component.information.PdpComponentInformation;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.timer.Timer;
-import de.fraunhofer.iese.mydata.timer.TimerId;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.connector.ConnectorFactory;
+import de.fraunhofer.iese.mydata.core.component.information.PdpComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.timer.Timer;
+import de.fraunhofer.iese.mydata.core.timer.TimerId;
 
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;

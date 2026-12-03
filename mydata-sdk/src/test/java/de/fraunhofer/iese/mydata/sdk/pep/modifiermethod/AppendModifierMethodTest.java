@@ -27,8 +27,8 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import de.fraunhofer.iese.mydata.sdk.util.DataFactory;
 import de.fraunhofer.iese.mydata.sdk.pep.modifiers.string.AppendModifierMethod;
 import de.fraunhofer.iese.mydata.sdk.pep.testdata.model.Person;
-import de.fraunhofer.iese.mydata.policy.parameter.Parameter;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.policy.parameter.Parameter;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;

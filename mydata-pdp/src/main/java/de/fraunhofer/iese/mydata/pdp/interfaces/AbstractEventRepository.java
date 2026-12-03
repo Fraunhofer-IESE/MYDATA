@@ -22,13 +22,13 @@
 
 package de.fraunhofer.iese.mydata.pdp.interfaces;
 
-import de.fraunhofer.iese.mydata.policy.Policy;
-import de.fraunhofer.iese.mydata.policy.PolicyId;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.event.history.HistoricEventTrackItem;
-import de.fraunhofer.iese.mydata.policy.event.history.IEventRepository;
-import de.fraunhofer.iese.mydata.util.SecureXmlUtils;
+import de.fraunhofer.iese.mydata.core.policy.Policy;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.event.history.HistoricEventTrackItem;
+import de.fraunhofer.iese.mydata.core.policy.event.history.IEventRepository;
+import de.fraunhofer.iese.mydata.core.util.SecureXmlUtils;
 
 import org.apache.commons.codec.digest.DigestUtils;
 import org.slf4j.Logger;

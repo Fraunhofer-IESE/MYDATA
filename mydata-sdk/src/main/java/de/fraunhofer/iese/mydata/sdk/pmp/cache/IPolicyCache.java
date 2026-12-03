@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.pmp.cache;
 
-import de.fraunhofer.iese.mydata.policy.Policy;
+import de.fraunhofer.iese.mydata.core.policy.Policy;
 
 import java.util.Optional;
 import java.util.Set;

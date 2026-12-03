@@ -11,8 +11,8 @@
   <artifactId>mydata-connectors-rest</artifactId>
   <packaging>jar</packaging>
 
-  <name>MYDATA :: Connectors REST</name>
-  <description>MYDATA mydata-connectors-rest — REST client connectors (PIP, PDP, PMP, PXP, ManagementService).</description>
+  <name>MYDATA Connectors REST</name>
+  <description>MYDATA Connectors REST</description>
 
   <dependencies>
     <dependency>

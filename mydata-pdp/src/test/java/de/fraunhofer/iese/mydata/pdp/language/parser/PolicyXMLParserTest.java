@@ -33,8 +33,8 @@ import de.fraunhofer.iese.mydata.pdp.language.model.PolicyMechanism;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.IFunction;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.AndFunction;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.PipOperator;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
 
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;

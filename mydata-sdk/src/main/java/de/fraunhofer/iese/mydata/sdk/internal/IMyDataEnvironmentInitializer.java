@@ -22,11 +22,11 @@
 
 package de.fraunhofer.iese.mydata.sdk.internal;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.component.connector.OAuthCredentials;
-import de.fraunhofer.iese.mydata.exception.InitializationException;
-import de.fraunhofer.iese.mydata.policy.event.history.IEventRepository;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.component.connector.OAuthCredentials;
+import de.fraunhofer.iese.mydata.core.exception.InitializationException;
+import de.fraunhofer.iese.mydata.core.policy.event.history.IEventRepository;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import java.net.URI;
 

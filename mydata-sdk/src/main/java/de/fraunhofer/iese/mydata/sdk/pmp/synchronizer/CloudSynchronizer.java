@@ -22,27 +22,27 @@
 
 package de.fraunhofer.iese.mydata.sdk.pmp.synchronizer;
 
-import de.fraunhofer.iese.mydata.client.ClientId;
-import de.fraunhofer.iese.mydata.client.SyncNotification;
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.component.information.PepComponentInformation;
-import de.fraunhofer.iese.mydata.component.information.PipComponentInformation;
-import de.fraunhofer.iese.mydata.component.information.PxpComponentInformation;
-import de.fraunhofer.iese.mydata.component.interfaces.IManagementService;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.client.ClientId;
+import de.fraunhofer.iese.mydata.core.client.SyncNotification;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.component.information.PepComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.information.PipComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.information.PxpComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IManagementService;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
 import de.fraunhofer.iese.mydata.sdk.pmp.cache.IPolicyCache;
 import de.fraunhofer.iese.mydata.sdk.pmp.cache.ITimerCache;
 import de.fraunhofer.iese.mydata.sdk.pmp.cache.PolicyCache;
 import de.fraunhofer.iese.mydata.sdk.pmp.cache.TimerCache;
-import de.fraunhofer.iese.mydata.policy.IPolicyService;
-import de.fraunhofer.iese.mydata.policy.Policy;
-import de.fraunhofer.iese.mydata.policy.PolicyId;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
-import de.fraunhofer.iese.mydata.timer.ITimerService;
-import de.fraunhofer.iese.mydata.timer.Timer;
-import de.fraunhofer.iese.mydata.timer.TimerId;
+import de.fraunhofer.iese.mydata.core.policy.IPolicyService;
+import de.fraunhofer.iese.mydata.core.policy.Policy;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.timer.ITimerService;
+import de.fraunhofer.iese.mydata.core.timer.Timer;
+import de.fraunhofer.iese.mydata.core.timer.TimerId;
 
 import com.google.gson.reflect.TypeToken;
 import org.jspecify.annotations.Nullable;

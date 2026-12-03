@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.pep.pepinterfaces;
 
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.PepServiceDescription;
 
 @PepServiceDescription(componentName = "singleton")

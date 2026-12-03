@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.pdp.language.model;
 
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
 
 import jakarta.xml.bind.annotation.adapters.XmlAdapter;
 

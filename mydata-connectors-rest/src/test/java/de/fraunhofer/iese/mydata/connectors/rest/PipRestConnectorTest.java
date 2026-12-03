@@ -27,11 +27,11 @@ import static org.hamcrest.Matchers.equalTo;
 import static org.hamcrest.Matchers.instanceOf;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.policy.PipRequest;
-import de.fraunhofer.iese.mydata.policy.event.InfoId;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
-import de.fraunhofer.iese.mydata.policy.parameter.Parameter;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.policy.PipRequest;
+import de.fraunhofer.iese.mydata.core.policy.event.InfoId;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.parameter.Parameter;
 
 import org.apache.hc.client5.http.ClientProtocolException;
 import org.junit.jupiter.api.BeforeEach;

@@ -22,9 +22,9 @@
 
 package de.fraunhofer.iese.mydata.sdk.util;
 
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.exception.InhibitException;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.exception.InhibitException;
 
 import io.reactivex.rxjava3.core.Observable;
 

@@ -22,14 +22,14 @@
 
 package de.fraunhofer.iese.mydata.pdp.language.model;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.IFunction;
 import de.fraunhofer.iese.mydata.pdp.language.parser.PolicyVisitor;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
-import de.fraunhofer.iese.mydata.policy.parameter.DataType;
-import de.fraunhofer.iese.mydata.policy.parameter.Parameter;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataType;
+import de.fraunhofer.iese.mydata.core.policy.parameter.Parameter;
 
 import com.google.gson.JsonSyntaxException;
 import com.google.gson.reflect.TypeToken;
@@ -156,7 +156,7 @@ public class PolicyEvent<T> extends DataObject<T> implements IFunction {
     if (evt == null) {
       return this.defaultValue;
     }
-    final de.fraunhofer.iese.mydata.policy.parameter.Parameter<?> eventParam = evt
+    final de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<?> eventParam = evt
         .getParameterForName(this.getName());
 
     if (eventParam == null) {

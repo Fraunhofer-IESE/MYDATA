@@ -24,7 +24,7 @@ package de.fraunhofer.iese.mydata.sdk.pep.common;
 
 /**
  * Modifiers is not registered or unavailable at Pep application. So imposing
- * {@link de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision} is not
+ * {@link de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision} is not
  * possible
  */
 public class ModifierNotFoundException extends RuntimeException {

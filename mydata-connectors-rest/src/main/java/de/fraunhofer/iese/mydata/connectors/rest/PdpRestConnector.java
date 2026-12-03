@@ -22,19 +22,19 @@
 
 package de.fraunhofer.iese.mydata.connectors.rest;
 
-import de.fraunhofer.iese.mydata.component.ComponentType;
-import de.fraunhofer.iese.mydata.component.connector.Authentication;
-import de.fraunhofer.iese.mydata.component.connector.Connector;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
-import de.fraunhofer.iese.mydata.exception.ResourceUpdateException;
-import de.fraunhofer.iese.mydata.policy.Policy;
-import de.fraunhofer.iese.mydata.policy.PolicyId;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.ConflictingPolicyException;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.Parameter;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.component.ComponentType;
+import de.fraunhofer.iese.mydata.core.component.connector.Authentication;
+import de.fraunhofer.iese.mydata.core.component.connector.Connector;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.exception.ResourceUpdateException;
+import de.fraunhofer.iese.mydata.core.policy.Policy;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.ConflictingPolicyException;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.Parameter;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.converter.HttpMessageNotReadableException;
@@ -230,7 +230,7 @@ public class PdpRestConnector extends AbstractRestConnector implements IPolicyDe
 
   @Override
   public boolean updatePolicy(Policy policy, ZoneId zoneIdOfSolution)
-      throws IOException, de.fraunhofer.iese.mydata.exception.ResourceUpdateException {
+      throws IOException, de.fraunhofer.iese.mydata.core.exception.ResourceUpdateException {
     throw new UnsupportedOperationException(METHOD_NOT_SUPPORTED);
   }
 

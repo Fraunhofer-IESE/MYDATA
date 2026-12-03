@@ -22,8 +22,8 @@
 
 package de.fraunhofer.iese.mydata.sdk.pep.common;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonArray;

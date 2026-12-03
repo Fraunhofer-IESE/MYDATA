@@ -27,11 +27,11 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyExecutionPoint;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyInformationPoint;
-import de.fraunhofer.iese.mydata.exception.ConflictingResourceException;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyExecutionPoint;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyInformationPoint;
+import de.fraunhofer.iese.mydata.core.exception.ConflictingResourceException;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

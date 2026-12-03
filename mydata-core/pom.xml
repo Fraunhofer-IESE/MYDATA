@@ -12,8 +12,8 @@
   <artifactId>mydata-core</artifactId>
   <packaging>jar</packaging>
 
-  <name>MYDATA :: Core</name>
-  <description>MYDATA mydata-core — Shared domain vocabulary for all components: entities, policy model, exceptions, common types.</description>
+  <name>MYDATA Core</name>
+  <description>MYDATA Core</description>
 
   <dependencies>
     <dependency>

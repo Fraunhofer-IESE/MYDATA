@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.pdp;
 
-import static de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision.DECISION_ALLOW;
+import static de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision.DECISION_ALLOW;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -32,10 +32,10 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoMoreInteractions;
 import static org.mockito.Mockito.when;
 
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.interfaces.IManagementService;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IManagementService;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
 import de.fraunhofer.iese.mydata.pdp.interfaces.IPolicyStore;
 import de.fraunhofer.iese.mydata.pdp.language.model.Policy;
 import de.fraunhofer.iese.mydata.pdp.language.model.PolicyDecision;
@@ -43,10 +43,10 @@ import de.fraunhofer.iese.mydata.pdp.language.model.PolicyMechanism;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.EventMatchOperator;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.bool.ExecuteFunction;
 import de.fraunhofer.iese.mydata.pdp.utils.PolicyStoreMapMatching;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.ConflictingPolicyException;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.ConflictingPolicyException;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

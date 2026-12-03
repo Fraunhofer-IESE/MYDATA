@@ -22,12 +22,12 @@
 
 package de.fraunhofer.iese.mydata.connectors.rest;
 
-import de.fraunhofer.iese.mydata.component.ComponentType;
-import de.fraunhofer.iese.mydata.component.connector.Authentication;
-import de.fraunhofer.iese.mydata.component.connector.Connector;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyInformationPoint;
-import de.fraunhofer.iese.mydata.policy.PipRequest;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.component.ComponentType;
+import de.fraunhofer.iese.mydata.core.component.connector.Authentication;
+import de.fraunhofer.iese.mydata.core.component.connector.Connector;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyInformationPoint;
+import de.fraunhofer.iese.mydata.core.policy.PipRequest;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
 
 import org.springframework.http.HttpEntity;
 import org.springframework.http.HttpMethod;

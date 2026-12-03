@@ -25,15 +25,15 @@ package de.fraunhofer.iese.mydata.sdk.spring.pip;
 import static org.springframework.http.HttpStatus.OK;
 import static org.springframework.http.MediaType.APPLICATION_JSON_VALUE;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.health.HealthStatus;
-import de.fraunhofer.iese.mydata.component.health.Status;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyInformationPoint;
-import de.fraunhofer.iese.mydata.policy.PipRequest;
-import de.fraunhofer.iese.mydata.policy.exception.InformationUndeterminableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.health.HealthStatus;
+import de.fraunhofer.iese.mydata.core.component.health.Status;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyInformationPoint;
+import de.fraunhofer.iese.mydata.core.policy.PipRequest;
+import de.fraunhofer.iese.mydata.core.policy.exception.InformationUndeterminableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
 import de.fraunhofer.iese.mydata.sdk.spring.registry.RestExposeHelper;
 
 import jakarta.servlet.http.HttpServletResponse;

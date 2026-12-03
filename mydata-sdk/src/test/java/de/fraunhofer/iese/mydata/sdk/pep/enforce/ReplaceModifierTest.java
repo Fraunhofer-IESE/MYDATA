@@ -25,7 +25,7 @@ package de.fraunhofer.iese.mydata.sdk.pep.enforce;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import de.fraunhofer.iese.mydata.sdk.pep.modifiers.basic.ReplaceModifierMethod;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 
 import com.jayway.jsonpath.Configuration;
 import com.jayway.jsonpath.DocumentContext;

@@ -24,7 +24,7 @@ package de.fraunhofer.iese.mydata.sdk.pep.modifiers.string;
 
 import de.fraunhofer.iese.mydata.sdk.pep.common.PrimitiveModifierMethod;
 import de.fraunhofer.iese.mydata.sdk.pep.modifiers.basic.ReplaceModifierMethod;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 import de.fraunhofer.iese.mydata.sdk.registry.ActionDescription;
 
 /***

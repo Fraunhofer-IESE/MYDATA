@@ -25,13 +25,13 @@ package de.fraunhofer.iese.mydata.pdp.language.model.function.bool;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
 import de.fraunhofer.iese.mydata.pdp.Evaluation;
 import de.fraunhofer.iese.mydata.pdp.language.model.PolicyConstant;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.EMultiFunctionMode;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.IFunction;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
 
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
@@ -104,7 +104,7 @@ public class ContainsFunctionTest {
    */
   public static Collection<Object[]> data() throws IOException, URISyntaxException {
 
-    final de.fraunhofer.iese.mydata.policy.parameter.Parameter p = getUserParameter();
+    final de.fraunhofer.iese.mydata.core.policy.parameter.Parameter p = getUserParameter();
 
     return Arrays.asList(new Object[][] {
         {
@@ -178,10 +178,10 @@ public class ContainsFunctionTest {
     });
   }
 
-  private static de.fraunhofer.iese.mydata.policy.parameter.Parameter getUserParameter()
+  private static de.fraunhofer.iese.mydata.core.policy.parameter.Parameter getUserParameter()
       throws IOException, URISyntaxException {
     return MyDataEntity.fromJson(readResourceFile("unknownParameter.json"),
-        de.fraunhofer.iese.mydata.policy.parameter.Parameter.class);
+        de.fraunhofer.iese.mydata.core.policy.parameter.Parameter.class);
   }
 
   /**

@@ -25,8 +25,8 @@ package de.fraunhofer.iese.mydata.pdp.utils;
 import de.fraunhofer.iese.mydata.pdp.interfaces.IPolicyStore;
 import de.fraunhofer.iese.mydata.pdp.language.model.Policy;
 import de.fraunhofer.iese.mydata.pdp.language.model.PolicyMechanism;
-import de.fraunhofer.iese.mydata.policy.PolicyId;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
 
 import java.time.ZoneId;
 import java.util.Collections;

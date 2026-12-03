@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.pmp.cache;
 
-import de.fraunhofer.iese.mydata.timer.Timer;
+import de.fraunhofer.iese.mydata.core.timer.Timer;
 
 import java.util.Optional;
 import java.util.Set;

@@ -29,13 +29,13 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.when;
 
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.information.PepComponentInformation;
-import de.fraunhofer.iese.mydata.component.interfaces.IBasicManagementService;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.information.PepComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IBasicManagementService;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
 import de.fraunhofer.iese.mydata.sdk.internal.IMyDataEnvironmentFullFace;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.RxPep;
 
 import org.junit.jupiter.api.BeforeAll;

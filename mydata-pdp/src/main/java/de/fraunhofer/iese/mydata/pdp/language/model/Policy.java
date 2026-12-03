@@ -23,7 +23,7 @@
 package de.fraunhofer.iese.mydata.pdp.language.model;
 
 import de.fraunhofer.iese.mydata.pdp.language.parser.PolicyVisitor;
-import de.fraunhofer.iese.mydata.policy.PolicyId;
+import de.fraunhofer.iese.mydata.core.policy.PolicyId;
 
 import jakarta.xml.bind.annotation.XmlAttribute;
 import jakarta.xml.bind.annotation.XmlElement;

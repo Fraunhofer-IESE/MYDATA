@@ -26,12 +26,12 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.verify;
 
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
 import de.fraunhofer.iese.mydata.sdk.internal.IMyDataEnvironmentFullFace;
 import de.fraunhofer.iese.mydata.sdk.pep.common.DecisionEnforcer;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.InhibitException;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.InhibitException;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

@@ -23,9 +23,9 @@
 package de.fraunhofer.iese.mydata.sdk.pep.common;
 
 import de.fraunhofer.iese.mydata.sdk.pep.modifiers.basic.DeleteModifierMethod;
-import de.fraunhofer.iese.mydata.policy.decision.AuthorizationDecision;
-import de.fraunhofer.iese.mydata.policy.exception.InhibitException;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
+import de.fraunhofer.iese.mydata.core.policy.exception.InhibitException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 
 /**
  * It's any implementation is responsible for
@@ -36,7 +36,7 @@ public interface DecisionEnforcer {
 
   /**
    * To add @{@link ModifierMethod} against
-   * registered @{@link de.fraunhofer.iese.mydata.policy.decision.ModifierEngine}
+   * registered @{@link de.fraunhofer.iese.mydata.core.policy.decision.ModifierEngine}
    * i.e @{@link DeleteModifierMethod}
    *
    * @param modifierMethod Adds an actor.

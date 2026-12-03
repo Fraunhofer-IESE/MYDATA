@@ -22,9 +22,9 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.pep;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.exception.InitializationException;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.InitializationException;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
 import de.fraunhofer.iese.mydata.sdk.reactive.ReactivePep;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.PepServiceDescription;
 

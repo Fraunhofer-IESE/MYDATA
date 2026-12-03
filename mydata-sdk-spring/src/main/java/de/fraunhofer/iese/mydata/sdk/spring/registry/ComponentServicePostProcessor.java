@@ -22,10 +22,10 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.registry;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.sdk.environment.OperationalMode;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.ComponentType;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.ComponentType;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.OperationalMode;
 
 import org.apache.commons.lang3.StringUtils;
 import org.jspecify.annotations.Nullable;

@@ -25,8 +25,8 @@ package de.fraunhofer.iese.mydata.connectors.rest;
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.equalTo;
 
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.policy.decision.ExecuteAction;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.policy.decision.ExecuteAction;
 
 import org.apache.hc.client5.http.ClientProtocolException;
 import org.junit.jupiter.api.BeforeEach;

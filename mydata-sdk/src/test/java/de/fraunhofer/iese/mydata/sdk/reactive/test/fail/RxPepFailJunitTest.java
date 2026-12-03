@@ -25,15 +25,15 @@ package de.fraunhofer.iese.mydata.sdk.reactive.test.fail;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.mockito.Mockito.doReturn;
 
-import de.fraunhofer.iese.mydata.component.interfaces.IBasicManagementService;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyDecisionPoint;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IBasicManagementService;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
 import de.fraunhofer.iese.mydata.sdk.internal.IMyDataEnvironmentFullFace;
 import de.fraunhofer.iese.mydata.sdk.pep.MockedPdpPmp;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
 import de.fraunhofer.iese.mydata.sdk.reactive.RxPepFactory;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.IncorrectPepDescriptionError;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import org.junit.jupiter.api.Test;
 import org.mockito.Mockito;

@@ -22,18 +22,18 @@
 
 package de.fraunhofer.iese.mydata.connectors.rest;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.connector.Authentication;
-import de.fraunhofer.iese.mydata.component.connector.OAuthCredentials;
-import de.fraunhofer.iese.mydata.component.health.HealthStatus;
-import de.fraunhofer.iese.mydata.component.interfaces.IMyDataComponent;
-import de.fraunhofer.iese.mydata.exception.ConflictingResourceException;
-import de.fraunhofer.iese.mydata.exception.ForbiddenException;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.exception.MessagingException;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
-import de.fraunhofer.iese.mydata.exception.ResourceUpdateException;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.connector.Authentication;
+import de.fraunhofer.iese.mydata.core.component.connector.OAuthCredentials;
+import de.fraunhofer.iese.mydata.core.component.health.HealthStatus;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IMyDataComponent;
+import de.fraunhofer.iese.mydata.core.exception.ConflictingResourceException;
+import de.fraunhofer.iese.mydata.core.exception.ForbiddenException;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.MessagingException;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.exception.ResourceUpdateException;
 
 import com.google.gson.Gson;
 import org.apache.hc.client5.http.impl.classic.HttpClientBuilder;

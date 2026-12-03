@@ -22,8 +22,8 @@
 
 package de.fraunhofer.iese.mydata.pdp.language.model.function.bool;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
 import de.fraunhofer.iese.mydata.pdp.PxpExecutor;
 import de.fraunhofer.iese.mydata.pdp.language.model.BooleanParameter;
 import de.fraunhofer.iese.mydata.pdp.language.model.ListParameter;
@@ -33,10 +33,10 @@ import de.fraunhofer.iese.mydata.pdp.language.model.PolicyParameter;
 import de.fraunhofer.iese.mydata.pdp.language.model.StringParameter;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.IFunction;
 import de.fraunhofer.iese.mydata.pdp.language.parser.PolicyVisitor;
-import de.fraunhofer.iese.mydata.policy.event.ActionId;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.event.ActionId;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
 
 import jakarta.xml.bind.annotation.XmlAttribute;
 import jakarta.xml.bind.annotation.XmlElement;

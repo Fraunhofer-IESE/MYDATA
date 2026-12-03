@@ -22,16 +22,16 @@
 
 package de.fraunhofer.iese.mydata.pdp.language.parser;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.policy.PolicyDeployableGroup;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.policy.PolicyDeployableGroup;
 
 import jakarta.validation.groups.Default;
 
 public class PolicyTransformer {
 
   public de.fraunhofer.iese.mydata.pdp.language.model.Policy fromCoreToPdp(
-      de.fraunhofer.iese.mydata.policy.Policy corePolicy)
+      de.fraunhofer.iese.mydata.core.policy.Policy corePolicy)
       throws InvalidEntityException, TransformationException {
     MyDataEntity.validateAndNullCheck(corePolicy, PolicyDeployableGroup.class, Default.class);
     final IPolicyParser policyParser = new PolicyXmlParser();

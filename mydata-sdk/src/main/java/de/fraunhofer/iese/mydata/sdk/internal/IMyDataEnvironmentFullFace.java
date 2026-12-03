@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.internal;
 
-import de.fraunhofer.iese.mydata.sdk.environment.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
 
 /**
  * The interface covers all the functionalities a MyDataEnvironment implementation needs to provide.

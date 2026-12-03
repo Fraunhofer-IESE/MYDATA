@@ -22,21 +22,21 @@
 
 package de.fraunhofer.iese.mydata.pdp.utils;
 
-import de.fraunhofer.iese.mydata.client.ClientId;
-import de.fraunhofer.iese.mydata.component.connector.ConnectorFactory;
-import de.fraunhofer.iese.mydata.component.connector.OAuthCredentials;
-import de.fraunhofer.iese.mydata.component.information.PipComponentInformation;
-import de.fraunhofer.iese.mydata.component.information.PxpComponentInformation;
-import de.fraunhofer.iese.mydata.component.information.method.MethodInterfaceDescription;
-import de.fraunhofer.iese.mydata.component.interfaces.IBasicManagementService;
-import de.fraunhofer.iese.mydata.component.interfaces.IMyDataComponent;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyExecutionPoint;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyInformationPoint;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.client.ClientId;
+import de.fraunhofer.iese.mydata.core.component.connector.ConnectorFactory;
+import de.fraunhofer.iese.mydata.core.component.connector.OAuthCredentials;
+import de.fraunhofer.iese.mydata.core.component.information.PipComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.information.PxpComponentInformation;
+import de.fraunhofer.iese.mydata.core.component.information.method.MethodInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IBasicManagementService;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IMyDataComponent;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyExecutionPoint;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyInformationPoint;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
 import de.fraunhofer.iese.mydata.pdp.PolicyDecisionPoint;
 import de.fraunhofer.iese.mydata.pdp.interfaces.IConnectorCache;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

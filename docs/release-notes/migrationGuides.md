@@ -17,20 +17,7 @@ Example packages: org.springframework.boot.spring-boot-test
 <mydata.version>4.0.0</mydata.version>
 ```
 
-- Update the package versions and names in your `pom.xml` from ind2uce to mydata:
-
-```xml
-<dependency>
-	<groupId>de.fraunhofer.iese.mydata</groupId>
-	<artifactId>mydata-core</artifactId>
-	<version>${mydata.version}</version>
-</dependency>
-<dependency>
-	<groupId>de.fraunhofer.iese.mydata</groupId>
-	<artifactId>mydata-sdk</artifactId>
-	<version>${mydata.version}</version>
-</dependency>
-```
+- Update the Maven artifact names used in MYDATA 4.0 according to the artifact names documented in that release; do not use the 5.0 `mydata-*` coordinates in this historical migration step.
 
 - `Alive check url` is not longer necessary and developers should not use it any longer and remove it throughout the code and properties.
 
@@ -42,7 +29,7 @@ Example packages: org.springframework.boot.spring-boot-test
 import de.fraunhofer.iese.mydata.policy.event.Event;
 import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
 import de.fraunhofer.iese.mydata.policy.exception.InhibitException;
-import de.fraunhofer.iese.mydata.sdk.util.MyDataUtil;
+
 ```
 
 - When replacing the old imports, consider replacing the PEP calls too. With MYDATA Control Technologies 4.0 there are a few helper (like [MyDataUtil](../api-sdk/de/fraunhofer/iese/mydata/sdk/util/MyDataUtil.html) that enable an easier handling of PEPs (see also [Using a custom PEP](../sdk/howto_library.html#_enforce_data_using_a_custom_reactive_pep)):
@@ -72,9 +59,9 @@ System.out.println(enforcedUser.getName());
 
 ```java
 import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.sdk.reactive.common.EventParameter;
-import de.fraunhofer.iese.mydata.sdk.reactive.common.EventSpecification;
-import de.fraunhofer.iese.mydata.sdk.reactive.common.Modifiers;
+import de.fraunhofer.iese.mydata.reactive.common.EventParameter;
+import de.fraunhofer.iese.mydata.reactive.common.EventSpecification;
+import de.fraunhofer.iese.mydata.reactive.common.Modifiers;
 import io.reactivex.rxjava3.core.Observable;
 ```
 
@@ -90,3 +77,54 @@ import io.reactivex.rxjava3.core.Observable;
 - Replace the initialization of the MYDATA Control Technologies environment according to your needs. In MYDATA Control Technologies 4.0, there are several modes available that are initialized differently. Please read the manual pages to learn all about it: [Working with the library](../sdk/howto_library.html#_working_with_the_library)
 
 - For non Spring Boot applications, the registration of a custom PEP is different. Learn more about it in the manual: [Register a custom PEP](../sdk/howto_library.html#_enforce_data_using_a_custom_reactive_pep)
+
+## Migration from MYDATA Control Technologies 4.x to 5.0
+
+### Maven artifacts
+
+MYDATA Control Technologies 5.0 introduces the `mydata-*` artifact names. Update your dependencies as follows:
+
+| 4.x artifact | 5.0 artifact |
+|---|---|
+| `core` | `mydata-core` |
+| `pdp` | `mydata-pdp` |
+| `connectors-rest` | `mydata-connectors-rest` |
+| `sdk` | `mydata-sdk` |
+| `sdk-spring` | `mydata-sdk-spring` |
+
+Example:
+
+```xml
+<properties>
+  <mydata.version>5.0.0</mydata.version>
+</properties>
+
+<dependency>
+  <groupId>de.fraunhofer.iese.mydata</groupId>
+  <artifactId>mydata-sdk</artifactId>
+  <version>${mydata.version}</version>
+</dependency>
+```
+
+For Spring applications, replace `sdk-spring` with `mydata-sdk-spring`. `mydata-pdp` remains optional; add `mydata-pdp` explicitly when using a local operational mode or Event History.
+
+### Java packages
+
+Update imports for the 5.0 package structure:
+
+| 4.x package area | 5.0 package area |
+|---|---|
+| `de.fraunhofer.iese.mydata` (SDK root classes) | `de.fraunhofer.iese.mydata.sdk` |
+| `de.fraunhofer.iese.mydata.pep.*` | `de.fraunhofer.iese.mydata.sdk.pep.*` |
+| `de.fraunhofer.iese.mydata.reactive.*` | `de.fraunhofer.iese.mydata.sdk.reactive.*` |
+| `de.fraunhofer.iese.mydata.util.*` | `de.fraunhofer.iese.mydata.sdk.util.*` |
+| `de.fraunhofer.iese.mydata.autoconfiguration.*` | `de.fraunhofer.iese.mydata.sdk.spring.autoconfiguration.*` |
+
+For example:
+
+```java
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.spring.eventhistory.EnableEventHistory;
+```
+
+After updating imports and dependencies, remove stale compiled classes or rebuild the application cleanly so that 4.x classes are not retained on the classpath.

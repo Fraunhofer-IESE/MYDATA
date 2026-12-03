@@ -22,13 +22,13 @@
 
 package de.fraunhofer.iese.mydata.pdp.utils;
 
-import de.fraunhofer.iese.mydata.component.information.method.MethodInterfaceDescription;
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyInformationPoint;
+import de.fraunhofer.iese.mydata.core.component.information.method.MethodInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyInformationPoint;
 import de.fraunhofer.iese.mydata.pdp.interfaces.IPipCache;
-import de.fraunhofer.iese.mydata.policy.PipRequest;
-import de.fraunhofer.iese.mydata.policy.exception.InformationUndeterminableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.policy.PipRequest;
+import de.fraunhofer.iese.mydata.core.policy.exception.InformationUndeterminableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

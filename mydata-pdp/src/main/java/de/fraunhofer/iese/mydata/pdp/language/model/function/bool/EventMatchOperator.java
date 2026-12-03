@@ -26,9 +26,9 @@ import de.fraunhofer.iese.mydata.pdp.language.model.PolicyConstant;
 import de.fraunhofer.iese.mydata.pdp.language.model.PolicyParameter;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.Function;
 import de.fraunhofer.iese.mydata.pdp.language.model.function.IFunction;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonParser;
@@ -125,7 +125,7 @@ public class EventMatchOperator extends Function {
     }
 
     final DataObject<?> left = param.evaluate(evt);
-    final de.fraunhofer.iese.mydata.policy.parameter.Parameter<?> right = evt
+    final de.fraunhofer.iese.mydata.core.policy.parameter.Parameter<?> right = evt
         .getParameterForName(param.getName());
 
     if (param.isComplex()) {

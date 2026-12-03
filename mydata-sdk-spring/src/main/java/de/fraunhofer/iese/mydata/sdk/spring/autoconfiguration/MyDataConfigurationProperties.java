@@ -22,8 +22,8 @@
 
 package de.fraunhofer.iese.mydata.sdk.spring.autoconfiguration;
 
-import de.fraunhofer.iese.mydata.sdk.environment.OperationalMode;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.sdk.OperationalMode;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Min;

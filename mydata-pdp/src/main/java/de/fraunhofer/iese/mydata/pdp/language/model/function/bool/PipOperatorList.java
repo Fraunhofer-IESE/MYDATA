@@ -22,9 +22,9 @@
 
 package de.fraunhofer.iese.mydata.pdp.language.model.function.bool;
 
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
 import de.fraunhofer.iese.mydata.pdp.language.model.ParameterListAdapter;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
 
 import jakarta.xml.bind.annotation.XmlAttribute;
 import jakarta.xml.bind.annotation.XmlRootElement;

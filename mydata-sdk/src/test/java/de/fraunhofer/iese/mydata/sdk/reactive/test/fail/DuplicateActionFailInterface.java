@@ -24,7 +24,7 @@ package de.fraunhofer.iese.mydata.sdk.reactive.test.fail;
 
 import de.fraunhofer.iese.mydata.sdk.util.User;
 import de.fraunhofer.iese.mydata.sdk.pep.modifiers.string.AnagramModifierMethod;
-import de.fraunhofer.iese.mydata.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.EventParameter;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.EventSpecification;
 import de.fraunhofer.iese.mydata.sdk.reactive.common.Modifiers;

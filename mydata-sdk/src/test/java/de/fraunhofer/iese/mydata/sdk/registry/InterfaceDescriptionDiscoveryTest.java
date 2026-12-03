@@ -27,14 +27,14 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assertions.fail;
 
-import de.fraunhofer.iese.mydata.component.ComponentType;
-import de.fraunhofer.iese.mydata.component.information.method.InputParameterDescription;
-import de.fraunhofer.iese.mydata.component.information.method.MethodInterfaceDescription;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.component.ComponentType;
+import de.fraunhofer.iese.mydata.core.component.information.method.InputParameterDescription;
+import de.fraunhofer.iese.mydata.core.component.information.method.MethodInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
 import de.fraunhofer.iese.mydata.sdk.registry.pipservice.ServiceWithMultipleServiceMethodsDocumented;
 import de.fraunhofer.iese.mydata.sdk.registry.pipservice.ServiceWithOneServiceMethod;
 import de.fraunhofer.iese.mydata.sdk.registry.pipservice.ServiceWithOneServiceMethodDocumented;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import org.junit.jupiter.api.Test;
 

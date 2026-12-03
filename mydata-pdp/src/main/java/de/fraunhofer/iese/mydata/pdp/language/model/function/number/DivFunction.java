@@ -23,9 +23,9 @@
 package de.fraunhofer.iese.mydata.pdp.language.model.function.number;
 
 import de.fraunhofer.iese.mydata.pdp.language.model.function.Function;
-import de.fraunhofer.iese.mydata.policy.event.Event;
-import de.fraunhofer.iese.mydata.policy.exception.EvaluationUndecidableException;
-import de.fraunhofer.iese.mydata.policy.parameter.DataObject;
+import de.fraunhofer.iese.mydata.core.policy.event.Event;
+import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.DataObject;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;

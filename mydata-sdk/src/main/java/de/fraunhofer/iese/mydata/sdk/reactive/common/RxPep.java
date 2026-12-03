@@ -22,7 +22,7 @@
 
 package de.fraunhofer.iese.mydata.sdk.reactive.common;
 
-import de.fraunhofer.iese.mydata.component.interfaces.IPolicyEnforcementPoint;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyEnforcementPoint;
 
 import io.reactivex.rxjava3.core.Observable;
 

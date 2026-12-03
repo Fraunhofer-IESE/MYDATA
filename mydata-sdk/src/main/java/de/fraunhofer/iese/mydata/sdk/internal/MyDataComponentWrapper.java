@@ -22,21 +22,21 @@
 
 package de.fraunhofer.iese.mydata.sdk.internal;
 
-import de.fraunhofer.iese.mydata.common.MyDataEntity;
-import de.fraunhofer.iese.mydata.component.ComponentId;
-import de.fraunhofer.iese.mydata.component.ComponentType;
-import de.fraunhofer.iese.mydata.component.health.HealthStatus;
-import de.fraunhofer.iese.mydata.component.health.Status;
-import de.fraunhofer.iese.mydata.component.information.method.InputParameterDescription;
-import de.fraunhofer.iese.mydata.component.information.method.MethodInterfaceDescription;
-import de.fraunhofer.iese.mydata.component.interfaces.IMyDataComponent;
-import de.fraunhofer.iese.mydata.exception.InvalidEntityException;
-import de.fraunhofer.iese.mydata.exception.NoSuchEntityException;
-import de.fraunhofer.iese.mydata.policy.exception.InformationUndeterminableException;
-import de.fraunhofer.iese.mydata.policy.parameter.Parameter;
-import de.fraunhofer.iese.mydata.policy.parameter.ParameterList;
+import de.fraunhofer.iese.mydata.core.common.MyDataEntity;
+import de.fraunhofer.iese.mydata.core.component.ComponentId;
+import de.fraunhofer.iese.mydata.core.component.ComponentType;
+import de.fraunhofer.iese.mydata.core.component.health.HealthStatus;
+import de.fraunhofer.iese.mydata.core.component.health.Status;
+import de.fraunhofer.iese.mydata.core.component.information.method.InputParameterDescription;
+import de.fraunhofer.iese.mydata.core.component.information.method.MethodInterfaceDescription;
+import de.fraunhofer.iese.mydata.core.component.interfaces.IMyDataComponent;
+import de.fraunhofer.iese.mydata.core.exception.InvalidEntityException;
+import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
+import de.fraunhofer.iese.mydata.core.policy.exception.InformationUndeterminableException;
+import de.fraunhofer.iese.mydata.core.policy.parameter.Parameter;
+import de.fraunhofer.iese.mydata.core.policy.parameter.ParameterList;
 import de.fraunhofer.iese.mydata.sdk.registry.InterfaceDescriptionDiscovery;
-import de.fraunhofer.iese.mydata.solution.SolutionId;
+import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 
 import org.apache.commons.lang3.ClassUtils;
 import org.slf4j.Logger;
@@ -55,8 +55,8 @@ import java.util.Optional;
 
 /**
  * Base class for wrapping components that do not have to implement the component's interface e.g.
- * {@link de.fraunhofer.iese.mydata.component.interfaces.IPolicyInformationPoint},
- * {@link de.fraunhofer.iese.mydata.component.interfaces.IPolicyExecutionPoint}
+ * {@link de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyInformationPoint},
+ * {@link de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyExecutionPoint}
  *
  * @param <T>
  */

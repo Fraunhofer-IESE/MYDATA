@@ -40,7 +40,7 @@ import java.util.stream.Collectors;
 /**
  * PostProcessor that creates and adds a BeanDefinition for each Interface that is
  * annotated with
- * {@link de.fraunhofer.iese.mydata.component.information.method.PepInterfaceDescription}.
+ * {@link de.fraunhofer.iese.mydata.core.component.information.method.PepInterfaceDescription}.
  * <p>
  * Like Spring Data Repository scanning this PostProcessor scans all the packages that are defined by
  * {@link EnablePolicyEnforcementPoint#basePackages()} or
