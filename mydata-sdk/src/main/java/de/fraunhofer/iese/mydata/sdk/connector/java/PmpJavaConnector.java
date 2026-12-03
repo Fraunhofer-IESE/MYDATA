@@ -39,11 +39,11 @@ import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
 import de.fraunhofer.iese.mydata.core.exception.ResourceUpdateException;
 import de.fraunhofer.iese.mydata.core.policy.Policy;
 import de.fraunhofer.iese.mydata.core.policy.PolicyId;
-import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager;
 import de.fraunhofer.iese.mydata.core.solution.SolutionId;
 import de.fraunhofer.iese.mydata.core.timer.Timer;
 import de.fraunhofer.iese.mydata.core.timer.TimerId;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager;
 
 import java.io.IOException;
 import java.net.URI;
@@ -59,7 +59,7 @@ public class PmpJavaConnector implements IBasicManagementService {
   private final IBasicManagementService basicManagementService;
 
   public PmpJavaConnector(URI uri) {
-    // java://de.fraunhofer.iese.mydata.sdk.environment.MyDataEnvironmentManager/{envId}/local-component/{componentId}
+    // java://de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager/{envId}/local-component/{componentId}
     final String environmentType = uri.getAuthority();
     if (!MyDataEnvironmentManager.class.getCanonicalName().equals(environmentType)) {
       throw new RuntimeException("Unsupported EnvironmentType " + environmentType);

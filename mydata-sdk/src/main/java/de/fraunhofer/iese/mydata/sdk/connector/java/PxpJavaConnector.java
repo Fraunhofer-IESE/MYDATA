@@ -48,7 +48,7 @@ public class PxpJavaConnector implements IPolicyExecutionPoint {
   private final IPolicyExecutionPoint pxp;
 
   public PxpJavaConnector(URI uri) {
-    // java://de.fraunhofer.iese.mydata.sdk.environment.MyDataEnvironmentManager/{envId}/local-component/{componentId}
+    // java://de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager/{envId}/local-component/{componentId}
     final String environmentType = uri.getAuthority();
     if (!MyDataEnvironmentManager.class.getCanonicalName().equals(environmentType)) {
       throw new RuntimeException("Unsupported EnvironmentType " + environmentType);
@@ -69,8 +69,11 @@ public class PxpJavaConnector implements IPolicyExecutionPoint {
     final Optional<IPolicyExecutionPoint> pxpOptional = myDataEnvironment
         .getManagedPxp(componentId);
     if (!pxpOptional.isPresent()) {
-      throw new RuntimeException("Component " + componentId
-          + " not registered in IMyDataEnvironment with id " + environmentId + ".");
+      throw new RuntimeException("Component "
+          + componentId
+          + " not registered in IMyDataEnvironment with id "
+          + environmentId
+          + ".");
     }
     this.pxp = pxpOptional.get();
   }

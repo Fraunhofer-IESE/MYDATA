@@ -75,7 +75,7 @@ It is a central part of the MYDATA Control Technologies Library and enables deve
 To do so, it provides access to the PMP and some really practical methods to ease the use.
 
 You can find the corresponding API-Documentation here:
-[IMyDataEnvironment](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html)
+[IMyDataEnvironment](../api-sdk/de/fraunhofer/iese/mydata/sdk/IMyDataEnvironment.html)
 
 The following sections describe how to use it.
 
@@ -311,13 +311,13 @@ public class MailPxp {
 You will have to pay special attention when registering PIP/PXP components because they need to be accessible to the PDP. Currently we distinguish three modes in which a service component can be registered to the `IMyDataEnvironment`:
 
 - **local:** component instance will be registered to the MyDataEnvironment, will be accessible to local PDP and component information will be published to PMP; no need to provide further information like URL.
--> [`registerLocalPip(...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerLocalPip(java.lang.String,java.lang.Object)) and [`registerLocalPxp(...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerLocalPxp(java.lang.String,java.lang.Object))
+-> [`registerLocalPip(...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/IMyDataEnvironment.html#registerLocalPip(java.lang.String,java.lang.Object)) and [`registerLocalPxp(...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/IMyDataEnvironment.html#registerLocalPxp(java.lang.String,java.lang.Object))
 - **managed:** component instance will be registered to the MyDataEnvironment, can programmatically be retrieved via
-[`getManagedPip(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#getManagedPip(de.fraunhofer.iese.mydata.component.ComponentId)) / [`getManagedPxp(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#getManagedPxp(de.fraunhofer.iese.mydata.component.ComponentId)) and the corresponding component information is published to the PMP.
--> [`registerManagedPip(...,...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerManagedPip(java.lang.String,java.lang.Object,java.util.List)) and [`registerManagedPxp(...,...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerManagedPxp(java.lang.String,java.lang.Object,java.util.List))
+[`getManagedPip(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/IMyDataEnvironment.html#getManagedPip(de.fraunhofer.iese.mydata.component.ComponentId)) / [`getManagedPxp(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/IMyDataEnvironment.html#getManagedPxp(de.fraunhofer.iese.mydata.component.ComponentId)) and the corresponding component information is published to the PMP.
+-> [`registerManagedPip(...,...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/IMyDataEnvironment.html#registerManagedPip(java.lang.String,java.lang.Object,java.util.List)) and [`registerManagedPxp(...,...,...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/IMyDataEnvironment.html#registerManagedPxp(java.lang.String,java.lang.Object,java.util.List))
 **You are in charge to make the component accessible for the PDP under the specified URL.**
 - **unmanaged:** component will not be managed by the MyDataEnvironment, only the component information is published to the PMP.
--> [`registerUnmanagedPip(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerUnmanagedPip(de.fraunhofer.iese.mydata.component.information.PipComponentInformation)) and [`registerUnmanagedPxp(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/environment/IMyDataEnvironment.html#registerUnmanagedPxp(de.fraunhofer.iese.mydata.component.information.PxpComponentInformation))
+-> [`registerUnmanagedPip(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/IMyDataEnvironment.html#registerUnmanagedPip(de.fraunhofer.iese.mydata.component.information.PipComponentInformation)) and [`registerUnmanagedPxp(...)`](../api-sdk/de/fraunhofer/iese/mydata/sdk/IMyDataEnvironment.html#registerUnmanagedPxp(de.fraunhofer.iese.mydata.component.information.PxpComponentInformation))
 **You are in charge to make the component accessible for the PDP.**
 
 > **⚠️ WARNING**

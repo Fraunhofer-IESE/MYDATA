@@ -31,9 +31,6 @@ import de.fraunhofer.iese.mydata.core.component.health.HealthStatus;
 import de.fraunhofer.iese.mydata.core.component.interfaces.IPolicyDecisionPoint;
 import de.fraunhofer.iese.mydata.core.exception.NoSuchEntityException;
 import de.fraunhofer.iese.mydata.core.exception.ResourceUpdateException;
-import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
-import de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager;
-import de.fraunhofer.iese.mydata.sdk.internal.TechnicalAccessGranter;
 import de.fraunhofer.iese.mydata.core.policy.Policy;
 import de.fraunhofer.iese.mydata.core.policy.PolicyId;
 import de.fraunhofer.iese.mydata.core.policy.decision.AuthorizationDecision;
@@ -41,8 +38,12 @@ import de.fraunhofer.iese.mydata.core.policy.event.Event;
 import de.fraunhofer.iese.mydata.core.policy.exception.ConflictingPolicyException;
 import de.fraunhofer.iese.mydata.core.policy.exception.EvaluationUndecidableException;
 import de.fraunhofer.iese.mydata.core.solution.SolutionId;
+import de.fraunhofer.iese.mydata.sdk.IMyDataEnvironment;
+import de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager;
+import de.fraunhofer.iese.mydata.sdk.internal.TechnicalAccessGranter;
 
 import com.google.gson.reflect.TypeToken;
+import org.jspecify.annotations.Nullable;
 
 import java.io.IOException;
 import java.lang.reflect.Type;
@@ -51,8 +52,6 @@ import java.time.ZoneId;
 import java.util.List;
 import java.util.Optional;
 import java.util.Set;
-
-import org.jspecify.annotations.Nullable;
 
 @Connector(protocol = {
     "java"
@@ -72,7 +71,7 @@ public class PdpJavaConnector implements IPolicyDecisionPoint {
   }
 
   public PdpJavaConnector(URI uri) {
-    // java://de.fraunhofer.iese.mydata.sdk.environment.MyDataEnvironmentManager/{envId}/local-component/{componentId}
+    // java://de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager/{envId}/local-component/{componentId}
     final String environmentType = uri.getAuthority();
     if (!MyDataEnvironmentManager.class.getCanonicalName().equals(environmentType)) {
       throw new RuntimeException("Unsupported EnvironmentType " + environmentType);
@@ -121,8 +120,7 @@ public class PdpJavaConnector implements IPolicyDecisionPoint {
   }
 
   @Override
-  public boolean clearAllCaches(@Nullable
-  SolutionId solutionId) throws IOException {
+  public boolean clearAllCaches(@Nullable SolutionId solutionId) throws IOException {
     return this.pdp.clearAllCaches(solutionId);
   }
 

@@ -51,7 +51,7 @@ public class PipJavaConnector implements IPolicyInformationPoint {
   private final IPolicyInformationPoint pip;
 
   public PipJavaConnector(URI uri) {
-    // java://de.fraunhofer.iese.mydata.sdk.environment.MyDataEnvironmentManager/{envId}/local-component/{componentId}
+    // java://de.fraunhofer.iese.mydata.sdk.MyDataEnvironmentManager/{envId}/local-component/{componentId}
     final String environmentType = uri.getAuthority();
     if (!MyDataEnvironmentManager.class.getCanonicalName().equals(environmentType)) {
       throw new RuntimeException("Unsupported EnvironmentType " + environmentType);
@@ -72,8 +72,11 @@ public class PipJavaConnector implements IPolicyInformationPoint {
     final Optional<IPolicyInformationPoint> pipOptional = myDataEnvironment
         .getManagedPip(componentId);
     if (!pipOptional.isPresent()) {
-      throw new RuntimeException("Component " + componentId
-          + " not registered in IMyDataEnvironment with id " + environmentId + ".");
+      throw new RuntimeException("Component "
+          + componentId
+          + " not registered in IMyDataEnvironment with id "
+          + environmentId
+          + ".");
     }
     this.pip = pipOptional.get();
   }
