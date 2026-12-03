@@ -29,5 +29,3 @@ New policies (rules) for data usage can be written at runtime. Among other thing
 MYDATA Control Technologies combines the administration of data sovereignty requirements and technical components in a central administration interface.
 
 On this page, you will learn how to integrate and use MYDATA Control Technologies.
-
-An overview of the Maven modules, their coordinates and package roots is given in [Module Structure](./module-structure.md).
