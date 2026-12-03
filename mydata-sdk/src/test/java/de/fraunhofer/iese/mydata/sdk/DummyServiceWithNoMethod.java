@@ -20,14 +20,8 @@
  * =================================LICENSE_END===================================
  */
 
-package de.fraunhofer.iese.mydata.sdk.environment;
+package de.fraunhofer.iese.mydata.sdk;
 
 
-import de.fraunhofer.iese.mydata.sdk.registry.ActionDescription;
-
-public class DummyServiceWithOneMethod {
-  @ActionDescription
-  public boolean bla() {
-    return true;
-  }
+public class DummyServiceWithNoMethod {
 }
